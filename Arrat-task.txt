@@ -1,3 +1,47 @@
+1. Write a C# program to input 5 elements in an array and display all elements.
+
+2. Write a C# program to find the sum of all array elements.
+
+3. Write a C# program to find the average of array elements.
+
+4. Write a C# program to find the largest element in an array.
+
+5. Write a C# program to find the smallest element in an array.
+
+6. Write a C# program to count even and odd numbers in an array.
+
+7. Write a C# program to count positive and negative numbers in an array.
+
+8. Write a C# program to search an element in an array.
+
+9. Write a C# program to find the second-largest element in an array.
+
+10. Write a C# program to reverse an array.
+
+Arithmetic Operations on Arrays
+11. Write a C# program to add two arrays.
+
+12. Write a C# program to subtract two arrays.
+
+13. Write a C# program to multiply two arrays element-wise.
+
+14. Write a C# program to divide two arrays element-wise (handle division by zero).
+
+15. Write a C# program to calculate the square of each array element.
+
+Intermediate Array Programs
+16. Write a C# program to sort array elements in ascending order.
+
+17. Write a C# program to sort array elements in descending order.
+
+18. Write a C# program to find duplicate elements in an array.
+
+19. Write a C# program to remove duplicate elements from an array.
+
+20. Write a C# program to merge two arrays into a single array.
+
+
+
 
 1. Input 5 elements in an array and display all elements
 -----------------------------------------------------

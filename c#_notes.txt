@@ -403,7 +403,180 @@ array[0]=new int[2];
 array[1]=new int[3];
 array[2]=new int[4];
 
+=============================11/12/2026=================
+Function of C#
+1.No return type No passing parameter.
+2.Return type no passing parameter.
+3.no return Type with passing parameter.
+4.return Type with passing parameter.
+----------------------------------------
+1.No return type and no passing parameter value:
+syntax:
+static void Function Name()
+{
+.
+.// block of code.
+.
+}
+//calling of function.
+Function Name()
+Example:
+namespace function2
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Details();
+        }
+        static void Details()
+        {
+            Console.WriteLine("This is No return no passing value ");
+            Console.ReadKey();
+        }
+    }
+}
+--
+Example2:
+namespace functionadd
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            add();
+        }
+        static void add()
+        {
+            int num;
+            int num2;
+            Console.WriteLine("Enter the first number ");
+            num = Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine("Enter second number ");
+            num2 = Convert.ToInt32(Console.ReadLine());
+            int sum = num + num2;
+            Console.WriteLine("sum of two number = " + sum);
+        }
+    }
+}
+-----------------------
+2.passing parameter and no return Type value:
+syntax:
+Function Name(....)
+{
+.
+.//block of code
+.
+}
+calling of Function
+Function Name()
+------------
 
+namespace function3
+{
+    internal class Program
+    {
+        static void multi(int a,int b)
+        {
+            Console.Write("Multiplication is = " + (a * b));
+        }
+        static void Main(string[] args)
+        {
+            int a, b;
+            Console.Write("Enter the number");
+            a = Int16.Parse(Console.ReadLine());
+            Console.Write("Enter the second number");
+            b = Convert.ToInt16(Console.ReadLine());
+            multi(a,b);
+            Console.ReadKey();
+        }
+    }
+}
+
+3.No passing parameter and return Type value:
+Syantax:
+function Name ()
+{
+.
+.// block of code
+.
+return variable;
+}
+//calling of function
+Function Name();
+---------------------------
+Example:
+namespace function4
+{
+    internal class Program
+    {
+        static int GetData()
+        {
+            return 500;
+        }
+        static void Main(string[] args)
+        {
+            int x = GetData();
+            Console.Write("apply of return type function print number "+x);
+            Console.WriteLine();
+        }
+    }
+}
+---------------
+Example:
+namespace function4
+{
+    internal class Program
+    {
+        static int GetData()
+        {
+            int a = 50;
+            int b = 20;
+            return a - b;
+        }
+        static void Main(string[] args)
+        {
+            int x = GetData();
+            Console.Write("apply of return type function print number "+x);
+            Console.ReadKey();
+        }
+    }
+}
+
+4.passing parameter and return value:
+Syantax:
+DataType Function_Name()
+{
+.
+.//block of code.
+.
+return VariableName;
+}
+//calling of  function
+DataType VariableName=Function_Name();
+Example:
+using System.Security.Cryptography.X509Certificates;
+
+namespace function5
+{
+    internal class Program
+    {
+        static int sub(int a, int b)
+        {
+            return a - b;
+        }
+        static void Main(string[] args)
+        {
+            Console.Write("Enter the number :");
+            int a = int.Parse(Console.ReadLine());
+            Console.Write("Enter the second number");
+            int b = Convert.ToInt32(Console.ReadLine());
+            int result = sub(a, b);
+            Console.WriteLine("Subtruction is = " + result);
+            Console.ReadKey();
+        }
+    }
+}
 
 
 
