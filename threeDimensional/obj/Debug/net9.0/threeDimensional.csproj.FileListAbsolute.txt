@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\threeDimensional\bin\Debug\net9.0\threeDimensional.exe
+D:\workspace\vs-code-workspace\c#\threeDimensional\bin\Debug\net9.0\threeDimensional.deps.json
+D:\workspace\vs-code-workspace\c#\threeDimensional\bin\Debug\net9.0\threeDimensional.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\threeDimensional\bin\Debug\net9.0\threeDimensional.dll
+D:\workspace\vs-code-workspace\c#\threeDimensional\bin\Debug\net9.0\threeDimensional.pdb
+D:\workspace\vs-code-workspace\c#\threeDimensional\obj\Debug\net9.0\threeDimensional.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\threeDimensional\obj\Debug\net9.0\threeDimensional.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\threeDimensional\obj\Debug\net9.0\threeDimensional.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\threeDimensional\obj\Debug\net9.0\threeDimensional.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\threeDimensional\obj\Debug\net9.0\threeDimensional.dll
+D:\workspace\vs-code-workspace\c#\threeDimensional\obj\Debug\net9.0\refint\threeDimensional.dll
+D:\workspace\vs-code-workspace\c#\threeDimensional\obj\Debug\net9.0\threeDimensional.pdb
+D:\workspace\vs-code-workspace\c#\threeDimensional\obj\Debug\net9.0\threeDimensional.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\threeDimensional\obj\Debug\net9.0\ref\threeDimensional.dll

@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-menu-driven\bin\Debug\net9.0\task-menu-driven.exe
+D:\workspace\vs-code-workspace\c#\task-menu-driven\bin\Debug\net9.0\task-menu-driven.deps.json
+D:\workspace\vs-code-workspace\c#\task-menu-driven\bin\Debug\net9.0\task-menu-driven.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-menu-driven\bin\Debug\net9.0\task-menu-driven.dll
+D:\workspace\vs-code-workspace\c#\task-menu-driven\bin\Debug\net9.0\task-menu-driven.pdb
+D:\workspace\vs-code-workspace\c#\task-menu-driven\obj\Debug\net9.0\task-menu-driven.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-menu-driven\obj\Debug\net9.0\task-menu-driven.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-menu-driven\obj\Debug\net9.0\task-menu-driven.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-menu-driven\obj\Debug\net9.0\task-menu-driven.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-menu-driven\obj\Debug\net9.0\task-menu-driven.dll
+D:\workspace\vs-code-workspace\c#\task-menu-driven\obj\Debug\net9.0\refint\task-menu-driven.dll
+D:\workspace\vs-code-workspace\c#\task-menu-driven\obj\Debug\net9.0\task-menu-driven.pdb
+D:\workspace\vs-code-workspace\c#\task-menu-driven\obj\Debug\net9.0\task-menu-driven.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-menu-driven\obj\Debug\net9.0\ref\task-menu-driven.dll

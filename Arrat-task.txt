@@ -1,0 +1,709 @@
+
+1. Input 5 elements in an array and display all elements
+-----------------------------------------------------
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int[] arr = new int[5];
+
+        Console.WriteLine("Enter 5 elements:");
+        for (int i = 0; i < 5; i++)
+        {
+            Console.Write("Element " + (i + 1) + ": ");
+            arr[i] = int.Parse(Console.ReadLine());
+        }
+
+        Console.WriteLine("\nArray elements are:");
+        for (int i = 0; i < arr.Length; i++)
+        {
+            Console.Write(arr[i] + " ");
+        }
+        Console.WriteLine();
+    }
+}
+
+
+-----------------------------------------------------
+2. Sum of all array elements
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter size of array: ");
+        int n = int.Parse(Console.ReadLine());
+        int[] arr = new int[n];
+        int sum = 0;
+
+        Console.WriteLine("Enter " + n + " elements:");
+        for (int i = 0; i < n; i++)
+        {
+            arr[i] = int.Parse(Console.ReadLine());
+            sum += arr[i];
+        }
+
+        Console.WriteLine("Sum = " + sum);
+    }
+}
+
+
+-----------------------------------------------------
+3. Average of array elements
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter size of array: ");
+        int n = int.Parse(Console.ReadLine());
+        int[] arr = new int[n];
+        int sum = 0;
+
+        Console.WriteLine("Enter " + n + " elements:");
+        for (int i = 0; i < n; i++)
+        {
+            arr[i] = int.Parse(Console.ReadLine());
+            sum += arr[i];
+        }
+
+        double avg = (double)sum / n;
+        Console.WriteLine("Average = " + avg);
+    }
+}
+
+
+-----------------------------------------------------
+4. Largest element in an array
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter size of array: ");
+        int n = int.Parse(Console.ReadLine());
+        int[] arr = new int[n];
+
+        Console.WriteLine("Enter " + n + " elements:");
+        for (int i = 0; i < n; i++)
+            arr[i] = int.Parse(Console.ReadLine());
+
+        int largest = arr[0];
+        for (int i = 1; i < n; i++)
+        {
+            if (arr[i] > largest)
+                largest = arr[i];
+        }
+
+        Console.WriteLine("Largest element = " + largest);
+    }
+}
+
+
+-----------------------------------------------------
+5. Smallest element in an array
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter size of array: ");
+        int n = int.Parse(Console.ReadLine());
+        int[] arr = new int[n];
+
+        Console.WriteLine("Enter " + n + " elements:");
+        for (int i = 0; i < n; i++)
+            arr[i] = int.Parse(Console.ReadLine());
+
+        int smallest = arr[0];
+        for (int i = 1; i < n; i++)
+        {
+            if (arr[i] < smallest)
+                smallest = arr[i];
+        }
+
+        Console.WriteLine("Smallest element = " + smallest);
+    }
+}
+
+
+-----------------------------------------------------
+6. Count even and odd numbers in an array
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter size of array: ");
+        int n = int.Parse(Console.ReadLine());
+        int[] arr = new int[n];
+        int even = 0, odd = 0;
+
+        Console.WriteLine("Enter " + n + " elements:");
+        for (int i = 0; i < n; i++)
+        {
+            arr[i] = int.Parse(Console.ReadLine());
+            if (arr[i] % 2 == 0)
+                even++;
+            else
+                odd++;
+        }
+
+        Console.WriteLine("Even numbers = " + even);
+        Console.WriteLine("Odd numbers  = " + odd);
+    }
+}
+
+
+-----------------------------------------------------
+7. Count positive and negative numbers in an array
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter size of array: ");
+        int n = int.Parse(Console.ReadLine());
+        int[] arr = new int[n];
+        int positive = 0, negative = 0, zero = 0;
+
+        Console.WriteLine("Enter " + n + " elements:");
+        for (int i = 0; i < n; i++)
+        {
+            arr[i] = int.Parse(Console.ReadLine());
+            if (arr[i] > 0)
+                positive++;
+            else if (arr[i] < 0)
+                negative++;
+            else
+                zero++;
+        }
+
+        Console.WriteLine("Positive numbers = " + positive);
+        Console.WriteLine("Negative numbers = " + negative);
+        Console.WriteLine("Zeros            = " + zero);
+    }
+}
+
+
+-----------------------------------------------------
+8. Search an element in an array
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter size of array: ");
+        int n = int.Parse(Console.ReadLine());
+        int[] arr = new int[n];
+
+        Console.WriteLine("Enter " + n + " elements:");
+        for (int i = 0; i < n; i++)
+            arr[i] = int.Parse(Console.ReadLine());
+
+        Console.Write("Enter element to search: ");
+        int key = int.Parse(Console.ReadLine());
+
+        bool found = false;
+        for (int i = 0; i < n; i++)
+        {
+            if (arr[i] == key)
+            {
+                Console.WriteLine("Element " + key + " found at index " + i + " (position " + (i + 1) + ")");
+                found = true;
+                break;
+            }
+        }
+
+        if (!found)
+            Console.WriteLine("Element " + key + " not found in the array.");
+    }
+}
+
+
+-----------------------------------------------------
+9. Second-largest element in an array
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter size of array (minimum 2): ");
+        int n = int.Parse(Console.ReadLine());
+        int[] arr = new int[n];
+
+        Console.WriteLine("Enter " + n + " elements:");
+        for (int i = 0; i < n; i++)
+            arr[i] = int.Parse(Console.ReadLine());
+
+        int largest = int.MinValue;
+        int second = int.MinValue;
+
+        for (int i = 0; i < n; i++)
+        {
+            if (arr[i] > largest)
+            {
+                second = largest;
+                largest = arr[i];
+            }
+            else if (arr[i] > second && arr[i] != largest)
+            {
+                second = arr[i];
+            }
+        }
+
+        if (second == int.MinValue)
+            Console.WriteLine("Second largest element nahi mila (sab elements same hain).");
+        else
+            Console.WriteLine("Second largest element = " + second);
+    }
+}
+
+
+-----------------------------------------------------
+10. Reverse an array
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter size of array: ");
+        int n = int.Parse(Console.ReadLine());
+        int[] arr = new int[n];
+
+        Console.WriteLine("Enter " + n + " elements:");
+        for (int i = 0; i < n; i++)
+            arr[i] = int.Parse(Console.ReadLine());
+
+        Console.WriteLine("\nReversed array:");
+        for (int i = n - 1; i >= 0; i--)
+        {
+            Console.Write(arr[i] + " ");
+        }
+        Console.WriteLine();
+
+        // Method 2 (original array ko hi reverse karna):
+        // Array.Reverse(arr);
+    }
+}
+
+
+
+
+-----------------------------------------------------
+11. Add two arrays
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter size of arrays: ");
+        int n = int.Parse(Console.ReadLine());
+        int[] a = new int[n];
+        int[] b = new int[n];
+        int[] result = new int[n];
+
+        Console.WriteLine("Enter elements of first array:");
+        for (int i = 0; i < n; i++)
+            a[i] = int.Parse(Console.ReadLine());
+
+        Console.WriteLine("Enter elements of second array:");
+        for (int i = 0; i < n; i++)
+            b[i] = int.Parse(Console.ReadLine());
+
+        for (int i = 0; i < n; i++)
+            result[i] = a[i] + b[i];
+
+        Console.WriteLine("\nSum array:");
+        for (int i = 0; i < n; i++)
+            Console.Write(result[i] + " ");
+        Console.WriteLine();
+    }
+}
+
+
+-----------------------------------------------------
+12. Subtract two arrays
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter size of arrays: ");
+        int n = int.Parse(Console.ReadLine());
+        int[] a = new int[n];
+        int[] b = new int[n];
+        int[] result = new int[n];
+
+        Console.WriteLine("Enter elements of first array:");
+        for (int i = 0; i < n; i++)
+            a[i] = int.Parse(Console.ReadLine());
+
+        Console.WriteLine("Enter elements of second array:");
+        for (int i = 0; i < n; i++)
+            b[i] = int.Parse(Console.ReadLine());
+
+        for (int i = 0; i < n; i++)
+            result[i] = a[i] - b[i];
+
+        Console.WriteLine("\nDifference array (first - second):");
+        for (int i = 0; i < n; i++)
+            Console.Write(result[i] + " ");
+        Console.WriteLine();
+    }
+}
+
+
+-----------------------------------------------------
+13. Multiply two arrays element-wise
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter size of arrays: ");
+        int n = int.Parse(Console.ReadLine());
+        int[] a = new int[n];
+        int[] b = new int[n];
+        int[] result = new int[n];
+
+        Console.WriteLine("Enter elements of first array:");
+        for (int i = 0; i < n; i++)
+            a[i] = int.Parse(Console.ReadLine());
+
+        Console.WriteLine("Enter elements of second array:");
+        for (int i = 0; i < n; i++)
+            b[i] = int.Parse(Console.ReadLine());
+
+        for (int i = 0; i < n; i++)
+            result[i] = a[i] * b[i];
+
+        Console.WriteLine("\nProduct array:");
+        for (int i = 0; i < n; i++)
+            Console.Write(result[i] + " ");
+        Console.WriteLine();
+    }
+}
+
+
+-----------------------------------------------------
+14. Divide two arrays element-wise (handle division by zero)
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter size of arrays: ");
+        int n = int.Parse(Console.ReadLine());
+        int[] a = new int[n];
+        int[] b = new int[n];
+
+        Console.WriteLine("Enter elements of first array:");
+        for (int i = 0; i < n; i++)
+            a[i] = int.Parse(Console.ReadLine());
+
+        Console.WriteLine("Enter elements of second array:");
+        for (int i = 0; i < n; i++)
+            b[i] = int.Parse(Console.ReadLine());
+
+        Console.WriteLine("\nDivision result (first / second):");
+        for (int i = 0; i < n; i++)
+        {
+            if (b[i] == 0)
+            {
+                Console.WriteLine(a[i] + " / " + b[i] + " = Division by zero not possible");
+            }
+            else
+            {
+                double result = (double)a[i] / b[i];
+                Console.WriteLine(a[i] + " / " + b[i] + " = " + result);
+            }
+        }
+    }
+}
+
+
+-----------------------------------------------------
+15. Square of each array element
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter size of array: ");
+        int n = int.Parse(Console.ReadLine());
+        int[] arr = new int[n];
+
+        Console.WriteLine("Enter " + n + " elements:");
+        for (int i = 0; i < n; i++)
+            arr[i] = int.Parse(Console.ReadLine());
+
+        Console.WriteLine("\nSquare of each element:");
+        for (int i = 0; i < n; i++)
+        {
+            Console.WriteLine(arr[i] + " ka square = " + (arr[i] * arr[i]));
+        }
+    }
+}
+
+
+
+
+-----------------------------------------------------
+16. Sort array elements in ascending order
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter size of array: ");
+        int n = int.Parse(Console.ReadLine());
+        int[] arr = new int[n];
+
+        Console.WriteLine("Enter " + n + " elements:");
+        for (int i = 0; i < n; i++)
+            arr[i] = int.Parse(Console.ReadLine());
+
+        // Bubble Sort
+        for (int i = 0; i < n - 1; i++)
+        {
+            for (int j = 0; j < n - i - 1; j++)
+            {
+                if (arr[j] > arr[j + 1])
+                {
+                    int temp = arr[j];
+                    arr[j] = arr[j + 1];
+                    arr[j + 1] = temp;
+                }
+            }
+        }
+
+        Console.WriteLine("\nAscending order:");
+        for (int i = 0; i < n; i++)
+            Console.Write(arr[i] + " ");
+        Console.WriteLine();
+
+        // Shortcut method: Array.Sort(arr);
+    }
+}
+
+
+-----------------------------------------------------
+17. Sort array elements in descending order
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter size of array: ");
+        int n = int.Parse(Console.ReadLine());
+        int[] arr = new int[n];
+
+        Console.WriteLine("Enter " + n + " elements:");
+        for (int i = 0; i < n; i++)
+            arr[i] = int.Parse(Console.ReadLine());
+
+        // Bubble Sort (descending)
+        for (int i = 0; i < n - 1; i++)
+        {
+            for (int j = 0; j < n - i - 1; j++)
+            {
+                if (arr[j] < arr[j + 1])
+                {
+                    int temp = arr[j];
+                    arr[j] = arr[j + 1];
+                    arr[j + 1] = temp;
+                }
+            }
+        }
+
+        Console.WriteLine("\nDescending order:");
+        for (int i = 0; i < n; i++)
+            Console.Write(arr[i] + " ");
+        Console.WriteLine();
+
+        // Shortcut method: Array.Sort(arr); Array.Reverse(arr);
+    }
+}
+
+
+-----------------------------------------------------
+18. Find duplicate elements in an array
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter size of array: ");
+        int n = int.Parse(Console.ReadLine());
+        int[] arr = new int[n];
+
+        Console.WriteLine("Enter " + n + " elements:");
+        for (int i = 0; i < n; i++)
+            arr[i] = int.Parse(Console.ReadLine());
+
+        bool foundDuplicate = false;
+        Console.WriteLine("\nDuplicate elements:");
+
+        for (int i = 0; i < n; i++)
+        {
+            // pehle check karo ki ye element pehle already aa chuka hai ya nahi
+            bool alreadyChecked = false;
+            for (int k = 0; k < i; k++)
+            {
+                if (arr[k] == arr[i])
+                {
+                    alreadyChecked = true;
+                    break;
+                }
+            }
+            if (alreadyChecked)
+                continue;
+
+            // ab count karo ki ye kitni baar aaya
+            int count = 0;
+            for (int j = 0; j < n; j++)
+            {
+                if (arr[i] == arr[j])
+                    count++;
+            }
+
+            if (count > 1)
+            {
+                Console.WriteLine(arr[i] + " (" + count + " times)");
+                foundDuplicate = true;
+            }
+        }
+
+        if (!foundDuplicate)
+            Console.WriteLine("Koi duplicate element nahi hai.");
+    }
+}
+
+
+-----------------------------------------------------
+19. Remove duplicate elements from an array
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter size of array: ");
+        int n = int.Parse(Console.ReadLine());
+        int[] arr = new int[n];
+
+        Console.WriteLine("Enter " + n + " elements:");
+        for (int i = 0; i < n; i++)
+            arr[i] = int.Parse(Console.ReadLine());
+
+        int[] unique = new int[n];
+        int count = 0;
+
+        for (int i = 0; i < n; i++)
+        {
+            bool isDuplicate = false;
+            for (int j = 0; j < count; j++)
+            {
+                if (arr[i] == unique[j])
+                {
+                    isDuplicate = true;
+                    break;
+                }
+            }
+
+            if (!isDuplicate)
+            {
+                unique[count] = arr[i];
+                count++;
+            }
+        }
+
+        Console.WriteLine("\nArray after removing duplicates:");
+        for (int i = 0; i < count; i++)
+            Console.Write(unique[i] + " ");
+        Console.WriteLine();
+
+        // Shortcut method: using System.Linq; arr.Distinct().ToArray();
+    }
+}
+
+
+-----------------------------------------------------
+20. Merge two arrays into a single array
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter size of first array: ");
+        int n1 = int.Parse(Console.ReadLine());
+        int[] a = new int[n1];
+
+        Console.WriteLine("Enter elements of first array:");
+        for (int i = 0; i < n1; i++)
+            a[i] = int.Parse(Console.ReadLine());
+
+        Console.Write("Enter size of second array: ");
+        int n2 = int.Parse(Console.ReadLine());
+        int[] b = new int[n2];
+
+        Console.WriteLine("Enter elements of second array:");
+        for (int i = 0; i < n2; i++)
+            b[i] = int.Parse(Console.ReadLine());
+
+        int[] merged = new int[n1 + n2];
+
+        for (int i = 0; i < n1; i++)
+            merged[i] = a[i];
+
+        for (int i = 0; i < n2; i++)
+            merged[n1 + i] = b[i];
+
+        Console.WriteLine("\nMerged array:");
+        for (int i = 0; i < merged.Length; i++)
+            Console.Write(merged[i] + " ");
+        Console.WriteLine();
+    }
+}
+
+

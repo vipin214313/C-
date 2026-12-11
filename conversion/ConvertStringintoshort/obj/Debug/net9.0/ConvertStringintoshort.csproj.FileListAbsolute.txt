@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoshort\bin\Debug\net9.0\ConvertStringintoshort.exe
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoshort\bin\Debug\net9.0\ConvertStringintoshort.deps.json
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoshort\bin\Debug\net9.0\ConvertStringintoshort.runtimeconfig.json
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoshort\bin\Debug\net9.0\ConvertStringintoshort.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoshort\bin\Debug\net9.0\ConvertStringintoshort.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoshort\obj\Debug\net9.0\ConvertStringintoshort.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoshort\obj\Debug\net9.0\ConvertStringintoshort.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoshort\obj\Debug\net9.0\ConvertStringintoshort.AssemblyInfo.cs
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoshort\obj\Debug\net9.0\ConvertStringintoshort.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoshort\obj\Debug\net9.0\ConvertStringintoshort.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoshort\obj\Debug\net9.0\refint\ConvertStringintoshort.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoshort\obj\Debug\net9.0\ConvertStringintoshort.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoshort\obj\Debug\net9.0\ConvertStringintoshort.genruntimeconfig.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoshort\obj\Debug\net9.0\ref\ConvertStringintoshort.dll

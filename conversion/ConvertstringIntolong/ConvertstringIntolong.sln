@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37906.3 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConvertstringIntolong", "ConvertstringIntolong.csproj", "{051C72F6-5EFC-4390-92FB-3BB1C704AF76}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{051C72F6-5EFC-4390-92FB-3BB1C704AF76}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{051C72F6-5EFC-4390-92FB-3BB1C704AF76}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{051C72F6-5EFC-4390-92FB-3BB1C704AF76}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{051C72F6-5EFC-4390-92FB-3BB1C704AF76}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B10BF837-02C4-4446-B511-35E5D4BA8CF3}
+	EndGlobalSection
+EndGlobal

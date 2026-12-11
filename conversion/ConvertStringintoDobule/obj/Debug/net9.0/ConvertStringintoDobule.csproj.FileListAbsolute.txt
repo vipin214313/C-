@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoDobule\bin\Debug\net9.0\ConvertStringintoDobule.exe
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoDobule\bin\Debug\net9.0\ConvertStringintoDobule.deps.json
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoDobule\bin\Debug\net9.0\ConvertStringintoDobule.runtimeconfig.json
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoDobule\bin\Debug\net9.0\ConvertStringintoDobule.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoDobule\bin\Debug\net9.0\ConvertStringintoDobule.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoDobule\obj\Debug\net9.0\ConvertStringintoDobule.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoDobule\obj\Debug\net9.0\ConvertStringintoDobule.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoDobule\obj\Debug\net9.0\ConvertStringintoDobule.AssemblyInfo.cs
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoDobule\obj\Debug\net9.0\ConvertStringintoDobule.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoDobule\obj\Debug\net9.0\ConvertStringintoDobule.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoDobule\obj\Debug\net9.0\refint\ConvertStringintoDobule.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoDobule\obj\Debug\net9.0\ConvertStringintoDobule.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoDobule\obj\Debug\net9.0\ConvertStringintoDobule.genruntimeconfig.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertStringintoDobule\obj\Debug\net9.0\ref\ConvertStringintoDobule.dll

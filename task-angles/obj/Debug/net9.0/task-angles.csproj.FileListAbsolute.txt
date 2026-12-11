@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-angles\bin\Debug\net9.0\task-angles.exe
+D:\workspace\vs-code-workspace\c#\task-angles\bin\Debug\net9.0\task-angles.deps.json
+D:\workspace\vs-code-workspace\c#\task-angles\bin\Debug\net9.0\task-angles.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-angles\bin\Debug\net9.0\task-angles.dll
+D:\workspace\vs-code-workspace\c#\task-angles\bin\Debug\net9.0\task-angles.pdb
+D:\workspace\vs-code-workspace\c#\task-angles\obj\Debug\net9.0\task-angles.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-angles\obj\Debug\net9.0\task-angles.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-angles\obj\Debug\net9.0\task-angles.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-angles\obj\Debug\net9.0\task-angles.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-angles\obj\Debug\net9.0\task-angles.dll
+D:\workspace\vs-code-workspace\c#\task-angles\obj\Debug\net9.0\refint\task-angles.dll
+D:\workspace\vs-code-workspace\c#\task-angles\obj\Debug\net9.0\task-angles.pdb
+D:\workspace\vs-code-workspace\c#\task-angles\obj\Debug\net9.0\task-angles.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-angles\obj\Debug\net9.0\ref\task-angles.dll

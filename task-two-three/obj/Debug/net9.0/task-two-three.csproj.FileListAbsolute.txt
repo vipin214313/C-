@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-two-three\bin\Debug\net9.0\task-two-three.exe
+D:\workspace\vs-code-workspace\c#\task-two-three\bin\Debug\net9.0\task-two-three.deps.json
+D:\workspace\vs-code-workspace\c#\task-two-three\bin\Debug\net9.0\task-two-three.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-two-three\bin\Debug\net9.0\task-two-three.dll
+D:\workspace\vs-code-workspace\c#\task-two-three\bin\Debug\net9.0\task-two-three.pdb
+D:\workspace\vs-code-workspace\c#\task-two-three\obj\Debug\net9.0\task-two-three.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-two-three\obj\Debug\net9.0\task-two-three.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-two-three\obj\Debug\net9.0\task-two-three.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-two-three\obj\Debug\net9.0\task-two-three.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-two-three\obj\Debug\net9.0\task-two-three.dll
+D:\workspace\vs-code-workspace\c#\task-two-three\obj\Debug\net9.0\refint\task-two-three.dll
+D:\workspace\vs-code-workspace\c#\task-two-three\obj\Debug\net9.0\task-two-three.pdb
+D:\workspace\vs-code-workspace\c#\task-two-three\obj\Debug\net9.0\task-two-three.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-two-three\obj\Debug\net9.0\ref\task-two-three.dll

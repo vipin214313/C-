@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-grade\bin\Debug\net9.0\task-grade.exe
+D:\workspace\vs-code-workspace\c#\task-grade\bin\Debug\net9.0\task-grade.deps.json
+D:\workspace\vs-code-workspace\c#\task-grade\bin\Debug\net9.0\task-grade.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-grade\bin\Debug\net9.0\task-grade.dll
+D:\workspace\vs-code-workspace\c#\task-grade\bin\Debug\net9.0\task-grade.pdb
+D:\workspace\vs-code-workspace\c#\task-grade\obj\Debug\net9.0\task-grade.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-grade\obj\Debug\net9.0\task-grade.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-grade\obj\Debug\net9.0\task-grade.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-grade\obj\Debug\net9.0\task-grade.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-grade\obj\Debug\net9.0\task-grade.dll
+D:\workspace\vs-code-workspace\c#\task-grade\obj\Debug\net9.0\refint\task-grade.dll
+D:\workspace\vs-code-workspace\c#\task-grade\obj\Debug\net9.0\task-grade.pdb
+D:\workspace\vs-code-workspace\c#\task-grade\obj\Debug\net9.0\task-grade.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-grade\obj\Debug\net9.0\ref\task-grade.dll

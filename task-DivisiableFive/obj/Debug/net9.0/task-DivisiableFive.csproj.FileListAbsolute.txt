@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-DivisiableFive\bin\Debug\net9.0\task-DivisiableFive.exe
+D:\workspace\vs-code-workspace\c#\task-DivisiableFive\bin\Debug\net9.0\task-DivisiableFive.deps.json
+D:\workspace\vs-code-workspace\c#\task-DivisiableFive\bin\Debug\net9.0\task-DivisiableFive.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-DivisiableFive\bin\Debug\net9.0\task-DivisiableFive.dll
+D:\workspace\vs-code-workspace\c#\task-DivisiableFive\bin\Debug\net9.0\task-DivisiableFive.pdb
+D:\workspace\vs-code-workspace\c#\task-DivisiableFive\obj\Debug\net9.0\task-DivisiableFive.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-DivisiableFive\obj\Debug\net9.0\task-DivisiableFive.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-DivisiableFive\obj\Debug\net9.0\task-DivisiableFive.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-DivisiableFive\obj\Debug\net9.0\task-DivisiableFive.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-DivisiableFive\obj\Debug\net9.0\task-DivisiableFive.dll
+D:\workspace\vs-code-workspace\c#\task-DivisiableFive\obj\Debug\net9.0\refint\task-DivisiableFive.dll
+D:\workspace\vs-code-workspace\c#\task-DivisiableFive\obj\Debug\net9.0\task-DivisiableFive.pdb
+D:\workspace\vs-code-workspace\c#\task-DivisiableFive\obj\Debug\net9.0\task-DivisiableFive.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-DivisiableFive\obj\Debug\net9.0\ref\task-DivisiableFive.dll

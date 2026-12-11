@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\ifexamples\bin\Debug\net9.0\ifexamples.exe
+D:\workspace\vs-code-workspace\c#\ifexamples\bin\Debug\net9.0\ifexamples.deps.json
+D:\workspace\vs-code-workspace\c#\ifexamples\bin\Debug\net9.0\ifexamples.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\ifexamples\bin\Debug\net9.0\ifexamples.dll
+D:\workspace\vs-code-workspace\c#\ifexamples\bin\Debug\net9.0\ifexamples.pdb
+D:\workspace\vs-code-workspace\c#\ifexamples\obj\Debug\net9.0\ifexamples.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\ifexamples\obj\Debug\net9.0\ifexamples.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\ifexamples\obj\Debug\net9.0\ifexamples.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\ifexamples\obj\Debug\net9.0\ifexamples.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\ifexamples\obj\Debug\net9.0\ifexamples.dll
+D:\workspace\vs-code-workspace\c#\ifexamples\obj\Debug\net9.0\refint\ifexamples.dll
+D:\workspace\vs-code-workspace\c#\ifexamples\obj\Debug\net9.0\ifexamples.pdb
+D:\workspace\vs-code-workspace\c#\ifexamples\obj\Debug\net9.0\ifexamples.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\ifexamples\obj\Debug\net9.0\ref\ifexamples.dll

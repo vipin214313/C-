@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-vowel\bin\Debug\net9.0\task-vowel.exe
+D:\workspace\vs-code-workspace\c#\task-vowel\bin\Debug\net9.0\task-vowel.deps.json
+D:\workspace\vs-code-workspace\c#\task-vowel\bin\Debug\net9.0\task-vowel.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-vowel\bin\Debug\net9.0\task-vowel.dll
+D:\workspace\vs-code-workspace\c#\task-vowel\bin\Debug\net9.0\task-vowel.pdb
+D:\workspace\vs-code-workspace\c#\task-vowel\obj\Debug\net9.0\task-vowel.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-vowel\obj\Debug\net9.0\task-vowel.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-vowel\obj\Debug\net9.0\task-vowel.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-vowel\obj\Debug\net9.0\task-vowel.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-vowel\obj\Debug\net9.0\task-vowel.dll
+D:\workspace\vs-code-workspace\c#\task-vowel\obj\Debug\net9.0\refint\task-vowel.dll
+D:\workspace\vs-code-workspace\c#\task-vowel\obj\Debug\net9.0\task-vowel.pdb
+D:\workspace\vs-code-workspace\c#\task-vowel\obj\Debug\net9.0\task-vowel.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-vowel\obj\Debug\net9.0\ref\task-vowel.dll

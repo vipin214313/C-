@@ -1,0 +1,410 @@
+
+Histroy of C#:
+-----------------------------
+c# is a  object Oriented Progarmming Language.
+
+Developed By Anders Heilsberg Microsoft.
+
+------------------------------
+yera 1999 Development
+2000 C# officialy Announced 
+2002 C# 1.01 released with  .net Framework 1.0
+2025 C# 14.0 Released
+
+=============================
+Used to develop:
+1- Web Application (ASP .Net)
+2- DESKTOP Applications.
+3-Windows Application.
+4-Mobile Applications.
+5-Game Using.
+6-Web API and Backend System. 
+
+-----------------------------------------
+Fearure Of C#:-
+------------------
+==>simple and  easy to learn
+==>Object oriented Progarmming(OOP)
+==>type safe Language.
+==>Platform independent with .Net.
+==>Exception handling.
+==>Automatic handling
+==>automatic memory management.
+
+----------------------------------
+How to create C# program :-
+
+1-NameSpace Section
+2- Class Section
+3-main Section
+4- UDF (userd define function)
+
+================================
+Behalf of code
+
+1-Using System:   (namespace system)
+2-class program  (create class)
+3-static void main()  (main Method; for program execution start)
+4-UDF  (create a user define function)
+5-console.writeLine()  (print of output)
+6-{..........}         (block of code)
+
+-----------------------------------------------
+Use DataType of C#:-
+1-Int            (1223131)
+2-string         ("Lucknow")
+3-float           15.64f
+4-double          23.55
+5-char             'A'
+6-boolean          true
+
+-----------------------------------------
+coverd topics in c#:-
+
+=>1-variable and datatype
+=>2-operators
+=>3-conditional statement
+=>4-Array
+=>5-Methods and functions
+6=> classes and object
+=>7-inheritance
+=>8-polymorphism
+=>9-Enacapsulation
+=>10-Abstraction
+=>11-Exception handling
+=>12-collection
+=>13-Asp.net with mvc
+=>14-Entity Framework
+
+===========================================02/12/2026===================================
+Output Method:-
+---------------
+1-Write()
+2-WriteLine()
+
+-------------------------
+==>both method are avalable are console class console is avalable into namespace write namespace:
+
+using system;
+using system.data; etc.....;
+---------------------------------------
+input method:
+1-Read ();
+2-ReadLine();
+3-ReadKey();
+
+
+ReadLine:it is use to take the input of staring name;
+example:
+name=console.ReadLine();
+
+==================================================04/12/2026====================================================
+type casting in c#:-when we convert one data type into another datatype then this process is know as type casting.
+
+there are diffrent type pf type casting in C#:-
+
+1-By using Parse() Method
+2-By using convert Class.
+------------------------------
+
+==>same  as c or c++
+1-By Using parse() Method :-parse() method is used to data type conversion.
+
+------------
+
+2-By Using Convert Class:- convert class is available into the system namespace.it have following build-in method for data type casting.
+
+like as ToInt(),ToFloat(),ToString(),ToDouble() etc......
+
+============================================================
+example:-
+x=Convert.ToFloat(console.readLine()); 
+
+main Important Method in typecasting in c#:-
+1-Convert Calss 
+2-parse method 
+3-ToString method
+4- TryParse Method.
+5-Implicity casting.
+6-Explicit Casting.
+=======================================================
+TryParse Method:-
+
+Examples:-
+
+string VariableName=Console.ReadLine();
+int.TryParse(VariableName,......)
+
+====================
+5-Implicit type Casting:-
+example:-
+int variableName=Convert.ToInt(Console.ReadLine());
+
+double variableName2=variableName1;
+---------------------------------------
+
+6-Explicit type casting:-
+--------------------------
+Examples:-  double variableName1=Convert.toDouble(Console.ReadLine());
+
+int variableName2=variableName1;
+
+
+=============================================08/12/2026 =================================
+Statement:-
+
+1-Conditional statement
+2-Loop Control Statement
+3-Jump  Control Statement
+----------------------------------------
+1-Conditional Statement:-c# are used to execute diffrent block of code depending on condition true are false.
+==>if statement
+==>Switch Statement
+==>else if (Ladder if)
+===>nested If statement.
+===>if else statement.
+--------------------------
+
+if-statement:-it execute code when the condition is true
+
+===>syntax of if statement:-
+
+		if(condition){
+		.
+		.//block of code
+		.
+		.
+		.
+		}
+		
+2-if-else-statement:-Execute one block if the condition is true otherwise another block;
+	if(condition){
+	.
+	.//condition is true
+	.
+	.
+	}else{
+	.
+	.//condition is false
+	.
+	}
+	
+-----------------------------------------
+3-else-if-statement:-else if statement it is used to chek multiple conditions.
+
+syntax:- if(conditions1){
+.
+.//block of code
+.
+.
+}else if(condition2){
+.
+.
+.//block of code
+.
+.
+}else if(condition3){
+.
+.//block of code
+.
+.}else{
+.
+.//block of code
+.
+}
+
+4-Switch-statement:-switch statement is used to execute diffrent block according to particular value.
+
+	syntax:-
+		switch(variable){
+		case 1:{
+		.
+		.
+		.//block of code
+		.
+		break;
+		}
+		.
+		.
+		.
+		.default:
+		{
+		.
+		.//block of code
+		.
+		break;
+		}
+		}
+		}
+
+5-Nested If:-
+	syntax of nested if statement:-
+		if(conditions1){
+		if(conditions2{
+		.
+		.
+		.//block of code
+		.
+		.
+		}else{
+		.
+		.//block of code
+		.
+		}
+		}else{
+		.
+		.//block of code
+		.
+		.
+		}
+		}
+		
+
+====================
+Loop Control Statement:- loop control statement is used to block of code repeated a given condition become false.
+
+==>loop help reduce repeated code and perform tasks multiple times.
+
+type of loops in c#:-
+1-for loop
+2-while loop
+3-do while loop
+4-foreach loop 
+
+there are two type of loop control statement:-
+1-Entry control loops
+2-exit control loops
+
+Entry Control loops:-
+1-for loop
+2-while loop
+
+-------------------------
+syntax of for loop:-
+
+for(inicialization;condition;increment){
+.
+.//block of code
+.
+}
+
+
+syntax of while loop:-
+
+while(condition){
+.
+.//block of code
+.
+}
+
+exit control loops :-
+1-do-while loop:-do while loop execute the statement first and check the condition.
+
+syntax:-
+do{
+.
+.//statement
+.
+.
+}
+while(condition)
+
+foreach loop:-
+foreach loop used to access element of array collection one by one.
+
+==>it automatically take  each element without using index.
+
+foreach(datatype variable in array)
+{
+.
+.//block of code
+.
+.
+}
+
+Jump Control Statement:-jump control statement is used to transfer to the control of program from one place to another.
+
+==>Jump Statement change the normal flow of program execution.
+
+-------------------
+type of jump control statement:-
+
+1-break;
+2-continue;
+3-goto;
+4-return;
+5-throw;
+
+break Statement:-break statement is used to terminate a loop.
+
+for(inicialization;condition;increment){
+.
+.
+.//block of code
+.
+.if(condition){
+
+.
+.
+.break;
+}
+}
+
+type of jump control statement:-
+
+ ==================================10/12/2026=============================
+ Array iin c#:- Array is a collection of element of the same data type store in a single variable.
+ 
+ ==>Array is used to store multiple values in one variable of creating sepreate variable.
+ 
+	syntax:- datatype[] variableName=new datatype[size];
+	
+	example:- int[] numbers=new int[5];   
+	
+types of Array in c#:-
+1-Single Dimensional Array.
+2-Multidimensional Array
+3-Jagged Array
+
+--------------------------
+1-Single Dimensional Array:-
+
+
+Multidimensional Array:- Multidimensional Array in c# is a collection of element arranged in rows and coloumns .it is used to store data in tabular form like as table
+---------------------------------
+Typers of Multidimensional:-
+1-two Dimensional Array(2D)
+2-three Dimensional Array(3D)
+
+Two Dimensional Array:-
+Syntax:-
+data_Type[,] Array_Name=new datatype[row,coloumns];
+
+example:-
+int[,] Array1=new int[2,3]; 
+
+2.Three dimensional Array:
+data_Type[,,]ArrayName=newdatatype[...,...,...]
+Example:
+int[,,]demoArray=new int[2,2,2]; 
+------------------------------
+3,3,3
+x
+value1 X value2 X value3=totalcalculateElement
+
+------------------------------------
+jagged array:- it is row to have a diffrent numbers of element.
+
+syntax:- 		DataType[][] Array_Name=new DataType[rows][];
+
+example:- int[] array=new int[3][];
+
+array[0]=new int[2];
+array[1]=new int[3];
+array[2]=new int[4];
+
+
+
+
+
+

@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\GaggedArray\bin\Debug\net9.0\GaggedArray.exe
+D:\workspace\vs-code-workspace\c#\GaggedArray\bin\Debug\net9.0\GaggedArray.deps.json
+D:\workspace\vs-code-workspace\c#\GaggedArray\bin\Debug\net9.0\GaggedArray.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\GaggedArray\bin\Debug\net9.0\GaggedArray.dll
+D:\workspace\vs-code-workspace\c#\GaggedArray\bin\Debug\net9.0\GaggedArray.pdb
+D:\workspace\vs-code-workspace\c#\GaggedArray\obj\Debug\net9.0\GaggedArray.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\GaggedArray\obj\Debug\net9.0\GaggedArray.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\GaggedArray\obj\Debug\net9.0\GaggedArray.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\GaggedArray\obj\Debug\net9.0\GaggedArray.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\GaggedArray\obj\Debug\net9.0\GaggedArray.dll
+D:\workspace\vs-code-workspace\c#\GaggedArray\obj\Debug\net9.0\refint\GaggedArray.dll
+D:\workspace\vs-code-workspace\c#\GaggedArray\obj\Debug\net9.0\GaggedArray.pdb
+D:\workspace\vs-code-workspace\c#\GaggedArray\obj\Debug\net9.0\GaggedArray.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\GaggedArray\obj\Debug\net9.0\ref\GaggedArray.dll

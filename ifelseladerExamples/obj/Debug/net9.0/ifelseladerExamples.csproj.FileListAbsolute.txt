@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\ifelseladerExamples\bin\Debug\net9.0\ifelseladerExamples.exe
+D:\workspace\vs-code-workspace\c#\ifelseladerExamples\bin\Debug\net9.0\ifelseladerExamples.deps.json
+D:\workspace\vs-code-workspace\c#\ifelseladerExamples\bin\Debug\net9.0\ifelseladerExamples.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\ifelseladerExamples\bin\Debug\net9.0\ifelseladerExamples.dll
+D:\workspace\vs-code-workspace\c#\ifelseladerExamples\bin\Debug\net9.0\ifelseladerExamples.pdb
+D:\workspace\vs-code-workspace\c#\ifelseladerExamples\obj\Debug\net9.0\ifelseladerExamples.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\ifelseladerExamples\obj\Debug\net9.0\ifelseladerExamples.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\ifelseladerExamples\obj\Debug\net9.0\ifelseladerExamples.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\ifelseladerExamples\obj\Debug\net9.0\ifelseladerExamples.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\ifelseladerExamples\obj\Debug\net9.0\ifelseladerExamples.dll
+D:\workspace\vs-code-workspace\c#\ifelseladerExamples\obj\Debug\net9.0\refint\ifelseladerExamples.dll
+D:\workspace\vs-code-workspace\c#\ifelseladerExamples\obj\Debug\net9.0\ifelseladerExamples.pdb
+D:\workspace\vs-code-workspace\c#\ifelseladerExamples\obj\Debug\net9.0\ifelseladerExamples.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\ifelseladerExamples\obj\Debug\net9.0\ref\ifelseladerExamples.dll

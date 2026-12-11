@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoFloat\bin\Debug\net9.0\ConvertIntegerIntoFloat.exe
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoFloat\bin\Debug\net9.0\ConvertIntegerIntoFloat.deps.json
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoFloat\bin\Debug\net9.0\ConvertIntegerIntoFloat.runtimeconfig.json
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoFloat\bin\Debug\net9.0\ConvertIntegerIntoFloat.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoFloat\bin\Debug\net9.0\ConvertIntegerIntoFloat.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoFloat\obj\Debug\net9.0\ConvertIntegerIntoFloat.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoFloat\obj\Debug\net9.0\ConvertIntegerIntoFloat.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoFloat\obj\Debug\net9.0\ConvertIntegerIntoFloat.AssemblyInfo.cs
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoFloat\obj\Debug\net9.0\ConvertIntegerIntoFloat.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoFloat\obj\Debug\net9.0\ConvertIntegerIntoFloat.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoFloat\obj\Debug\net9.0\refint\ConvertIntegerIntoFloat.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoFloat\obj\Debug\net9.0\ConvertIntegerIntoFloat.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoFloat\obj\Debug\net9.0\ConvertIntegerIntoFloat.genruntimeconfig.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoFloat\obj\Debug\net9.0\ref\ConvertIntegerIntoFloat.dll

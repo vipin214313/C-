@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\UI technolog\ConvertDecimalIntoInteger\bin\Debug\net9.0\ConvertDecimalIntoInteger.exe
+C:\Users\DELL\Desktop\UI technolog\ConvertDecimalIntoInteger\bin\Debug\net9.0\ConvertDecimalIntoInteger.deps.json
+C:\Users\DELL\Desktop\UI technolog\ConvertDecimalIntoInteger\bin\Debug\net9.0\ConvertDecimalIntoInteger.runtimeconfig.json
+C:\Users\DELL\Desktop\UI technolog\ConvertDecimalIntoInteger\bin\Debug\net9.0\ConvertDecimalIntoInteger.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertDecimalIntoInteger\bin\Debug\net9.0\ConvertDecimalIntoInteger.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertDecimalIntoInteger\obj\Debug\net9.0\ConvertDecimalIntoInteger.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\UI technolog\ConvertDecimalIntoInteger\obj\Debug\net9.0\ConvertDecimalIntoInteger.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertDecimalIntoInteger\obj\Debug\net9.0\ConvertDecimalIntoInteger.AssemblyInfo.cs
+C:\Users\DELL\Desktop\UI technolog\ConvertDecimalIntoInteger\obj\Debug\net9.0\ConvertDecimalIntoInteger.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertDecimalIntoInteger\obj\Debug\net9.0\ConvertDecimalIntoInteger.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertDecimalIntoInteger\obj\Debug\net9.0\refint\ConvertDecimalIntoInteger.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertDecimalIntoInteger\obj\Debug\net9.0\ConvertDecimalIntoInteger.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertDecimalIntoInteger\obj\Debug\net9.0\ConvertDecimalIntoInteger.genruntimeconfig.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertDecimalIntoInteger\obj\Debug\net9.0\ref\ConvertDecimalIntoInteger.dll

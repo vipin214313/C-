@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-discount\bin\Debug\net9.0\task-discount.exe
+D:\workspace\vs-code-workspace\c#\task-discount\bin\Debug\net9.0\task-discount.deps.json
+D:\workspace\vs-code-workspace\c#\task-discount\bin\Debug\net9.0\task-discount.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-discount\bin\Debug\net9.0\task-discount.dll
+D:\workspace\vs-code-workspace\c#\task-discount\bin\Debug\net9.0\task-discount.pdb
+D:\workspace\vs-code-workspace\c#\task-discount\obj\Debug\net9.0\task-discount.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-discount\obj\Debug\net9.0\task-discount.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-discount\obj\Debug\net9.0\task-discount.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-discount\obj\Debug\net9.0\task-discount.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-discount\obj\Debug\net9.0\task-discount.dll
+D:\workspace\vs-code-workspace\c#\task-discount\obj\Debug\net9.0\refint\task-discount.dll
+D:\workspace\vs-code-workspace\c#\task-discount\obj\Debug\net9.0\task-discount.pdb
+D:\workspace\vs-code-workspace\c#\task-discount\obj\Debug\net9.0\task-discount.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-discount\obj\Debug\net9.0\ref\task-discount.dll

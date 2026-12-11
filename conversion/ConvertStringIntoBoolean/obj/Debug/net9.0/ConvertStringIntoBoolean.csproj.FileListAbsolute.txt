@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoBoolean\bin\Debug\net9.0\ConvertStringIntoBoolean.exe
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoBoolean\bin\Debug\net9.0\ConvertStringIntoBoolean.deps.json
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoBoolean\bin\Debug\net9.0\ConvertStringIntoBoolean.runtimeconfig.json
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoBoolean\bin\Debug\net9.0\ConvertStringIntoBoolean.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoBoolean\bin\Debug\net9.0\ConvertStringIntoBoolean.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoBoolean\obj\Debug\net9.0\ConvertStringIntoBoolean.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoBoolean\obj\Debug\net9.0\ConvertStringIntoBoolean.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoBoolean\obj\Debug\net9.0\ConvertStringIntoBoolean.AssemblyInfo.cs
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoBoolean\obj\Debug\net9.0\ConvertStringIntoBoolean.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoBoolean\obj\Debug\net9.0\ConvertStringIntoBoolean.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoBoolean\obj\Debug\net9.0\refint\ConvertStringIntoBoolean.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoBoolean\obj\Debug\net9.0\ConvertStringIntoBoolean.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoBoolean\obj\Debug\net9.0\ConvertStringIntoBoolean.genruntimeconfig.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoBoolean\obj\Debug\net9.0\ref\ConvertStringIntoBoolean.dll

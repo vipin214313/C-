@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\UI technolog\ConvertstringIntolong\bin\Debug\net9.0\ConvertstringIntolong.exe
+C:\Users\DELL\Desktop\UI technolog\ConvertstringIntolong\bin\Debug\net9.0\ConvertstringIntolong.deps.json
+C:\Users\DELL\Desktop\UI technolog\ConvertstringIntolong\bin\Debug\net9.0\ConvertstringIntolong.runtimeconfig.json
+C:\Users\DELL\Desktop\UI technolog\ConvertstringIntolong\bin\Debug\net9.0\ConvertstringIntolong.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertstringIntolong\bin\Debug\net9.0\ConvertstringIntolong.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertstringIntolong\obj\Debug\net9.0\ConvertstringIntolong.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\UI technolog\ConvertstringIntolong\obj\Debug\net9.0\ConvertstringIntolong.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertstringIntolong\obj\Debug\net9.0\ConvertstringIntolong.AssemblyInfo.cs
+C:\Users\DELL\Desktop\UI technolog\ConvertstringIntolong\obj\Debug\net9.0\ConvertstringIntolong.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertstringIntolong\obj\Debug\net9.0\ConvertstringIntolong.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertstringIntolong\obj\Debug\net9.0\refint\ConvertstringIntolong.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertstringIntolong\obj\Debug\net9.0\ConvertstringIntolong.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertstringIntolong\obj\Debug\net9.0\ConvertstringIntolong.genruntimeconfig.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertstringIntolong\obj\Debug\net9.0\ref\ConvertstringIntolong.dll

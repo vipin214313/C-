@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37906.3 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "task-array-pastive-negative", "task-array-pastive-negative.csproj", "{B99A9CE8-D26D-4A29-9F3F-124674435074}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B99A9CE8-D26D-4A29-9F3F-124674435074}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B99A9CE8-D26D-4A29-9F3F-124674435074}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B99A9CE8-D26D-4A29-9F3F-124674435074}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B99A9CE8-D26D-4A29-9F3F-124674435074}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F2C6D190-715D-460D-99C1-F42AB6267C7A}
+	EndGlobalSection
+EndGlobal

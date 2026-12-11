@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\UI technolog\ConvertfloatIntoInteger\bin\Debug\net9.0\ConvertfloatIntoInteger.exe
+C:\Users\DELL\Desktop\UI technolog\ConvertfloatIntoInteger\bin\Debug\net9.0\ConvertfloatIntoInteger.deps.json
+C:\Users\DELL\Desktop\UI technolog\ConvertfloatIntoInteger\bin\Debug\net9.0\ConvertfloatIntoInteger.runtimeconfig.json
+C:\Users\DELL\Desktop\UI technolog\ConvertfloatIntoInteger\bin\Debug\net9.0\ConvertfloatIntoInteger.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertfloatIntoInteger\bin\Debug\net9.0\ConvertfloatIntoInteger.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertfloatIntoInteger\obj\Debug\net9.0\ConvertfloatIntoInteger.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\UI technolog\ConvertfloatIntoInteger\obj\Debug\net9.0\ConvertfloatIntoInteger.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertfloatIntoInteger\obj\Debug\net9.0\ConvertfloatIntoInteger.AssemblyInfo.cs
+C:\Users\DELL\Desktop\UI technolog\ConvertfloatIntoInteger\obj\Debug\net9.0\ConvertfloatIntoInteger.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertfloatIntoInteger\obj\Debug\net9.0\ConvertfloatIntoInteger.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertfloatIntoInteger\obj\Debug\net9.0\refint\ConvertfloatIntoInteger.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertfloatIntoInteger\obj\Debug\net9.0\ConvertfloatIntoInteger.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertfloatIntoInteger\obj\Debug\net9.0\ConvertfloatIntoInteger.genruntimeconfig.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertfloatIntoInteger\obj\Debug\net9.0\ref\ConvertfloatIntoInteger.dll

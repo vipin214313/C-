@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-even-odd\bin\Debug\net9.0\task-even-odd.exe
+D:\workspace\vs-code-workspace\c#\task-even-odd\bin\Debug\net9.0\task-even-odd.deps.json
+D:\workspace\vs-code-workspace\c#\task-even-odd\bin\Debug\net9.0\task-even-odd.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-even-odd\bin\Debug\net9.0\task-even-odd.dll
+D:\workspace\vs-code-workspace\c#\task-even-odd\bin\Debug\net9.0\task-even-odd.pdb
+D:\workspace\vs-code-workspace\c#\task-even-odd\obj\Debug\net9.0\task-even-odd.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-even-odd\obj\Debug\net9.0\task-even-odd.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-even-odd\obj\Debug\net9.0\task-even-odd.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-even-odd\obj\Debug\net9.0\task-even-odd.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-even-odd\obj\Debug\net9.0\task-even-odd.dll
+D:\workspace\vs-code-workspace\c#\task-even-odd\obj\Debug\net9.0\refint\task-even-odd.dll
+D:\workspace\vs-code-workspace\c#\task-even-odd\obj\Debug\net9.0\task-even-odd.pdb
+D:\workspace\vs-code-workspace\c#\task-even-odd\obj\Debug\net9.0\task-even-odd.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-even-odd\obj\Debug\net9.0\ref\task-even-odd.dll

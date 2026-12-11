@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-bank-age\bin\Debug\net9.0\task-bank-age.exe
+D:\workspace\vs-code-workspace\c#\task-bank-age\bin\Debug\net9.0\task-bank-age.deps.json
+D:\workspace\vs-code-workspace\c#\task-bank-age\bin\Debug\net9.0\task-bank-age.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-bank-age\bin\Debug\net9.0\task-bank-age.dll
+D:\workspace\vs-code-workspace\c#\task-bank-age\bin\Debug\net9.0\task-bank-age.pdb
+D:\workspace\vs-code-workspace\c#\task-bank-age\obj\Debug\net9.0\task-bank-age.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-bank-age\obj\Debug\net9.0\task-bank-age.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-bank-age\obj\Debug\net9.0\task-bank-age.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-bank-age\obj\Debug\net9.0\task-bank-age.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-bank-age\obj\Debug\net9.0\task-bank-age.dll
+D:\workspace\vs-code-workspace\c#\task-bank-age\obj\Debug\net9.0\refint\task-bank-age.dll
+D:\workspace\vs-code-workspace\c#\task-bank-age\obj\Debug\net9.0\task-bank-age.pdb
+D:\workspace\vs-code-workspace\c#\task-bank-age\obj\Debug\net9.0\task-bank-age.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-bank-age\obj\Debug\net9.0\ref\task-bank-age.dll

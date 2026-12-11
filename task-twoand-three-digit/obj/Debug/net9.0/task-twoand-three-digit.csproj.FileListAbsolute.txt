@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-twoand-three-digit\bin\Debug\net9.0\task-twoand-three-digit.exe
+D:\workspace\vs-code-workspace\c#\task-twoand-three-digit\bin\Debug\net9.0\task-twoand-three-digit.deps.json
+D:\workspace\vs-code-workspace\c#\task-twoand-three-digit\bin\Debug\net9.0\task-twoand-three-digit.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-twoand-three-digit\bin\Debug\net9.0\task-twoand-three-digit.dll
+D:\workspace\vs-code-workspace\c#\task-twoand-three-digit\bin\Debug\net9.0\task-twoand-three-digit.pdb
+D:\workspace\vs-code-workspace\c#\task-twoand-three-digit\obj\Debug\net9.0\task-twoand-three-digit.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-twoand-three-digit\obj\Debug\net9.0\task-twoand-three-digit.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-twoand-three-digit\obj\Debug\net9.0\task-twoand-three-digit.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-twoand-three-digit\obj\Debug\net9.0\task-twoand-three-digit.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-twoand-three-digit\obj\Debug\net9.0\task-twoand-three-digit.dll
+D:\workspace\vs-code-workspace\c#\task-twoand-three-digit\obj\Debug\net9.0\refint\task-twoand-three-digit.dll
+D:\workspace\vs-code-workspace\c#\task-twoand-three-digit\obj\Debug\net9.0\task-twoand-three-digit.pdb
+D:\workspace\vs-code-workspace\c#\task-twoand-three-digit\obj\Debug\net9.0\task-twoand-three-digit.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-twoand-three-digit\obj\Debug\net9.0\ref\task-twoand-three-digit.dll

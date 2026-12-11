@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\UI technolog\ConvertDoubleIntoString\bin\Debug\net9.0\ConvertDoubleIntoString.exe
+C:\Users\DELL\Desktop\UI technolog\ConvertDoubleIntoString\bin\Debug\net9.0\ConvertDoubleIntoString.deps.json
+C:\Users\DELL\Desktop\UI technolog\ConvertDoubleIntoString\bin\Debug\net9.0\ConvertDoubleIntoString.runtimeconfig.json
+C:\Users\DELL\Desktop\UI technolog\ConvertDoubleIntoString\bin\Debug\net9.0\ConvertDoubleIntoString.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertDoubleIntoString\bin\Debug\net9.0\ConvertDoubleIntoString.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertDoubleIntoString\obj\Debug\net9.0\ConvertDoubleIntoString.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\UI technolog\ConvertDoubleIntoString\obj\Debug\net9.0\ConvertDoubleIntoString.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertDoubleIntoString\obj\Debug\net9.0\ConvertDoubleIntoString.AssemblyInfo.cs
+C:\Users\DELL\Desktop\UI technolog\ConvertDoubleIntoString\obj\Debug\net9.0\ConvertDoubleIntoString.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertDoubleIntoString\obj\Debug\net9.0\ConvertDoubleIntoString.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertDoubleIntoString\obj\Debug\net9.0\refint\ConvertDoubleIntoString.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertDoubleIntoString\obj\Debug\net9.0\ConvertDoubleIntoString.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertDoubleIntoString\obj\Debug\net9.0\ConvertDoubleIntoString.genruntimeconfig.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertDoubleIntoString\obj\Debug\net9.0\ref\ConvertDoubleIntoString.dll

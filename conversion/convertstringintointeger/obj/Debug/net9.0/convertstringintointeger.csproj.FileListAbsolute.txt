@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\UI technolog\convertstringintointeger\bin\Debug\net9.0\convertstringintointeger.exe
+C:\Users\DELL\Desktop\UI technolog\convertstringintointeger\bin\Debug\net9.0\convertstringintointeger.deps.json
+C:\Users\DELL\Desktop\UI technolog\convertstringintointeger\bin\Debug\net9.0\convertstringintointeger.runtimeconfig.json
+C:\Users\DELL\Desktop\UI technolog\convertstringintointeger\bin\Debug\net9.0\convertstringintointeger.dll
+C:\Users\DELL\Desktop\UI technolog\convertstringintointeger\bin\Debug\net9.0\convertstringintointeger.pdb
+C:\Users\DELL\Desktop\UI technolog\convertstringintointeger\obj\Debug\net9.0\convertstringintointeger.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\UI technolog\convertstringintointeger\obj\Debug\net9.0\convertstringintointeger.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\UI technolog\convertstringintointeger\obj\Debug\net9.0\convertstringintointeger.AssemblyInfo.cs
+C:\Users\DELL\Desktop\UI technolog\convertstringintointeger\obj\Debug\net9.0\convertstringintointeger.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\UI technolog\convertstringintointeger\obj\Debug\net9.0\convertstringintointeger.dll
+C:\Users\DELL\Desktop\UI technolog\convertstringintointeger\obj\Debug\net9.0\refint\convertstringintointeger.dll
+C:\Users\DELL\Desktop\UI technolog\convertstringintointeger\obj\Debug\net9.0\convertstringintointeger.pdb
+C:\Users\DELL\Desktop\UI technolog\convertstringintointeger\obj\Debug\net9.0\convertstringintointeger.genruntimeconfig.cache
+C:\Users\DELL\Desktop\UI technolog\convertstringintointeger\obj\Debug\net9.0\ref\convertstringintointeger.dll

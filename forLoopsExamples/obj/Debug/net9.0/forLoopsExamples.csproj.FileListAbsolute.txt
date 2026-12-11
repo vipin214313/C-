@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\forLoopsExamples\bin\Debug\net9.0\forLoopsExamples.exe
+D:\workspace\vs-code-workspace\c#\forLoopsExamples\bin\Debug\net9.0\forLoopsExamples.deps.json
+D:\workspace\vs-code-workspace\c#\forLoopsExamples\bin\Debug\net9.0\forLoopsExamples.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\forLoopsExamples\bin\Debug\net9.0\forLoopsExamples.dll
+D:\workspace\vs-code-workspace\c#\forLoopsExamples\bin\Debug\net9.0\forLoopsExamples.pdb
+D:\workspace\vs-code-workspace\c#\forLoopsExamples\obj\Debug\net9.0\forLoopsExamples.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\forLoopsExamples\obj\Debug\net9.0\forLoopsExamples.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\forLoopsExamples\obj\Debug\net9.0\forLoopsExamples.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\forLoopsExamples\obj\Debug\net9.0\forLoopsExamples.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\forLoopsExamples\obj\Debug\net9.0\forLoopsExamples.dll
+D:\workspace\vs-code-workspace\c#\forLoopsExamples\obj\Debug\net9.0\refint\forLoopsExamples.dll
+D:\workspace\vs-code-workspace\c#\forLoopsExamples\obj\Debug\net9.0\forLoopsExamples.pdb
+D:\workspace\vs-code-workspace\c#\forLoopsExamples\obj\Debug\net9.0\forLoopsExamples.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\forLoopsExamples\obj\Debug\net9.0\ref\forLoopsExamples.dll

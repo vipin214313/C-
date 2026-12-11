@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoString\bin\Debug\net9.0\ConvertIntegerIntoString.exe
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoString\bin\Debug\net9.0\ConvertIntegerIntoString.deps.json
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoString\bin\Debug\net9.0\ConvertIntegerIntoString.runtimeconfig.json
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoString\bin\Debug\net9.0\ConvertIntegerIntoString.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoString\bin\Debug\net9.0\ConvertIntegerIntoString.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoString\obj\Debug\net9.0\ConvertIntegerIntoString.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoString\obj\Debug\net9.0\ConvertIntegerIntoString.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoString\obj\Debug\net9.0\ConvertIntegerIntoString.AssemblyInfo.cs
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoString\obj\Debug\net9.0\ConvertIntegerIntoString.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoString\obj\Debug\net9.0\ConvertIntegerIntoString.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoString\obj\Debug\net9.0\refint\ConvertIntegerIntoString.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoString\obj\Debug\net9.0\ConvertIntegerIntoString.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoString\obj\Debug\net9.0\ConvertIntegerIntoString.genruntimeconfig.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoString\obj\Debug\net9.0\ref\ConvertIntegerIntoString.dll

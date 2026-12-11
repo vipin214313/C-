@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-Arrau-5ekement\bin\Debug\net9.0\task-Arrau-5ekement.exe
+D:\workspace\vs-code-workspace\c#\task-Arrau-5ekement\bin\Debug\net9.0\task-Arrau-5ekement.deps.json
+D:\workspace\vs-code-workspace\c#\task-Arrau-5ekement\bin\Debug\net9.0\task-Arrau-5ekement.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-Arrau-5ekement\bin\Debug\net9.0\task-Arrau-5ekement.dll
+D:\workspace\vs-code-workspace\c#\task-Arrau-5ekement\bin\Debug\net9.0\task-Arrau-5ekement.pdb
+D:\workspace\vs-code-workspace\c#\task-Arrau-5ekement\obj\Debug\net9.0\task-Arrau-5ekement.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-Arrau-5ekement\obj\Debug\net9.0\task-Arrau-5ekement.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-Arrau-5ekement\obj\Debug\net9.0\task-Arrau-5ekement.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-Arrau-5ekement\obj\Debug\net9.0\task-Arrau-5ekement.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-Arrau-5ekement\obj\Debug\net9.0\task-Arrau-5ekement.dll
+D:\workspace\vs-code-workspace\c#\task-Arrau-5ekement\obj\Debug\net9.0\refint\task-Arrau-5ekement.dll
+D:\workspace\vs-code-workspace\c#\task-Arrau-5ekement\obj\Debug\net9.0\task-Arrau-5ekement.pdb
+D:\workspace\vs-code-workspace\c#\task-Arrau-5ekement\obj\Debug\net9.0\task-Arrau-5ekement.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-Arrau-5ekement\obj\Debug\net9.0\ref\task-Arrau-5ekement.dll

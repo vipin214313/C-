@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37906.3 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConvertDoubleintoInteger", "ConvertDoubleintoInteger.csproj", "{A6B3BC7C-4D24-421D-84DF-6A5A7EDB8547}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A6B3BC7C-4D24-421D-84DF-6A5A7EDB8547}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6B3BC7C-4D24-421D-84DF-6A5A7EDB8547}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6B3BC7C-4D24-421D-84DF-6A5A7EDB8547}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6B3BC7C-4D24-421D-84DF-6A5A7EDB8547}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D68FFA21-836F-46EA-8B89-DBE987E6B455}
+	EndGlobalSection
+EndGlobal

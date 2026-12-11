@@ -1,0 +1,1537 @@
+
+--- 1. Positive or Negative ---
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int num;
+
+        Console.Write("Enter a Number: ");
+        num = Convert.ToInt32(Console.ReadLine());
+
+        if (num > 0)
+        {
+            Console.WriteLine("Number is Positive");
+        }
+        else if (num < 0)
+        {
+            Console.WriteLine("Number is Negative");
+        }
+        else
+        {
+            Console.WriteLine("Number is Zero");
+        }
+    }
+}
+
+
+--- 2. Even or Odd ---
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int num;
+
+        Console.Write("Enter a Number: ");
+        num = Convert.ToInt32(Console.ReadLine());
+
+        if (num % 2 == 0)
+        {
+            Console.WriteLine("Number is Even");
+        }
+        else
+        {
+            Console.WriteLine("Number is Odd");
+        }
+    }
+}
+
+
+--- 3. Eligible to Vote ---
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int age;
+
+        Console.Write("Enter Age: ");
+        age = Convert.ToInt32(Console.ReadLine());
+
+        if (age >= 18)
+        {
+            Console.WriteLine("Eligible to Vote");
+        }
+        else
+        {
+            Console.WriteLine("Not Eligible to Vote");
+        }
+    }
+}
+
+
+--- 4. Zero or Non-Zero ---
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int num;
+
+        Console.Write("Enter a Number: ");
+        num = Convert.ToInt32(Console.ReadLine());
+
+        if (num == 0)
+        {
+            Console.WriteLine("Number is Zero");
+        }
+        else
+        {
+            Console.WriteLine("Number is Non-Zero");
+        }
+    }
+}
+
+
+--- 5. Greatest of Two Numbers ---
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int a, b;
+
+        Console.Write("Enter First Number: ");
+        a = Convert.ToInt32(Console.ReadLine());
+
+        Console.Write("Enter Second Number: ");
+        b = Convert.ToInt32(Console.ReadLine());
+
+        if (a > b)
+        {
+            Console.WriteLine(a + " is Greater");
+        }
+        else if (b > a)
+        {
+            Console.WriteLine(b + " is Greater");
+        }
+        else
+        {
+            Console.WriteLine("Both Numbers Are Equal");
+        }
+    }
+}
+
+
+--- 6. Smallest of Two Numbers ---
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int a, b;
+
+        Console.Write("Enter First Number: ");
+        a = Convert.ToInt32(Console.ReadLine());
+
+        Console.Write("Enter Second Number: ");
+        b = Convert.ToInt32(Console.ReadLine());
+
+        if (a < b)
+        {
+            Console.WriteLine(a + " is Smaller");
+        }
+        else if (b < a)
+        {
+            Console.WriteLine(b + " is Smaller");
+        }
+        else
+        {
+            Console.WriteLine("Both Numbers Are Equal");
+        }
+    }
+}
+
+
+--- 7. Divisible by 5 ---
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int num;
+
+        Console.Write("Enter a Number: ");
+        num = Convert.ToInt32(Console.ReadLine());
+
+        if (num % 5 == 0)
+        {
+            Console.WriteLine("Number is Divisible by 5");
+        }
+        else
+        {
+            Console.WriteLine("Number is Not Divisible by 5");
+        }
+    }
+}
+
+
+--- 8. Divisible by 3 and 7 ---
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int num;
+
+        Console.Write("Enter a Number: ");
+        num = Convert.ToInt32(Console.ReadLine());
+
+        if (num % 3 == 0 && num % 7 == 0)
+        {
+            Console.WriteLine("Number is Divisible by 3 and 7");
+        }
+        else
+        {
+            Console.WriteLine("Number is Not Divisible by 3 and 7");
+        }
+    }
+}
+
+
+--- 9. Eligible for Driving Licence (age >= 18) ---
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int age;
+
+        Console.Write("Enter Age: ");
+        age = Convert.ToInt32(Console.ReadLine());
+
+        if (age >= 18)
+        {
+            Console.WriteLine("Eligible for Driving Licence");
+        }
+        else
+        {
+            Console.WriteLine("Not Eligible for Driving Licence");
+        }
+    }
+}
+
+
+--- 10. Pass or Fail (passing marks 33) ---
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int marks;
+
+        Console.Write("Enter Marks: ");
+        marks = Convert.ToInt32(Console.ReadLine());
+
+        if (marks >= 33)
+        {
+            Console.WriteLine("Student is Pass");
+        }
+        else
+        {
+            Console.WriteLine("Student is Fail");
+        }
+    }
+}
+
+
+==================================================
+ LEVEL 2: IF-ELSE AND ELSE-IF
+==================================================
+
+--- 11. Greatest of Three Numbers ---
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int a, b, c;
+
+        Console.Write("Enter First Number: ");
+        a = Convert.ToInt32(Console.ReadLine());
+
+        Console.Write("Enter Second Number: ");
+        b = Convert.ToInt32(Console.ReadLine());
+
+        Console.Write("Enter Third Number: ");
+        c = Convert.ToInt32(Console.ReadLine());
+
+        if (a >= b && a >= c)
+        {
+            Console.WriteLine(a + " is Greatest");
+        }
+        else if (b >= a && b >= c)
+        {
+            Console.WriteLine(b + " is Greatest");
+        }
+        else
+        {
+            Console.WriteLine(c + " is Greatest");
+        }
+    }
+}
+
+
+--- 12. Smallest of Three Numbers ---
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int a, b, c;
+
+        Console.Write("Enter First Number: ");
+        a = Convert.ToInt32(Console.ReadLine());
+
+        Console.Write("Enter Second Number: ");
+        b = Convert.ToInt32(Console.ReadLine());
+
+        Console.Write("Enter Third Number: ");
+        c = Convert.ToInt32(Console.ReadLine());
+
+        if (a <= b && a <= c)
+        {
+            Console.WriteLine(a + " is Smallest");
+        }
+        else if (b <= a && b <= c)
+        {
+            Console.WriteLine(b + " is Smallest");
+        }
+        else
+        {
+            Console.WriteLine(c + " is Smallest");
+        }
+    }
+}
+
+
+--- 13. Leap Year ---
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int year;
+
+        Console.Write("Enter Year: ");
+        year = Convert.ToInt32(Console.ReadLine());
+
+        if ((year % 4 == 0 && year % 100 != 0) || (year % 400 == 0))
+        {
+            Console.WriteLine("Leap Year");
+        }
+        else
+        {
+            Console.WriteLine("Not a Leap Year");
+        }
+    }
+}
+
+
+--- 14. Vowel or Consonant ---
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        char ch;
+
+        Console.Write("Enter a Character: ");
+        ch = Convert.ToChar(Console.ReadLine());
+
+        ch = Char.ToLower(ch);
+
+        if (ch >= 'a' && ch <= 'z')
+        {
+            if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u')
+            {
+                Console.WriteLine("Character is Vowel");
+            }
+            else
+            {
+                Console.WriteLine("Character is Consonant");
+            }
+        }
+        else
+        {
+            Console.WriteLine("Not an Alphabet");
+        }
+    }
+}
+
+
+--- 15. Uppercase or Lowercase ---
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        char ch;
+
+        Console.Write("Enter a Character: ");
+        ch = Convert.ToChar(Console.ReadLine());
+
+        if (ch >= 'A' && ch <= 'Z')
+        {
+            Console.WriteLine("Character is Uppercase");
+        }
+        else if (ch >= 'a' && ch <= 'z')
+        {
+            Console.WriteLine("Character is Lowercase");
+        }
+        else
+        {
+            Console.WriteLine("Not an Alphabet");
+        }
+    }
+}
+
+
+--- 16. Alphabet, Digit or Special Character ---
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        char ch;
+
+        Console.Write("Enter a Character: ");
+        ch = Convert.ToChar(Console.ReadLine());
+
+        if ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z'))
+        {
+            Console.WriteLine("Character is Alphabet");
+        }
+        else if (ch >= '0' && ch <= '9')
+        {
+            Console.WriteLine("Character is Digit");
+        }
+        else
+        {
+            Console.WriteLine("Character is Special Character");
+        }
+    }
+}
+
+
+--- 17. Grade According to Marks (out of 100) ---
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int marks;
+
+        Console.Write("Enter Marks (0-100): ");
+        marks = Convert.ToInt32(Console.ReadLine());
+
+        if (marks < 0 || marks > 100)
+        {
+            Console.WriteLine("Invalid Marks");
+        }
+        else if (marks >= 90)
+        {
+            Console.WriteLine("Grade A+");
+        }
+        else if (marks >= 80)
+        {
+            Console.WriteLine("Grade A");
+        }
+        else if (marks >= 70)
+        {
+            Console.WriteLine("Grade B");
+        }
+        else if (marks >= 60)
+        {
+            Console.WriteLine("Grade C");
+        }
+        else if (marks >= 50)
+        {
+            Console.WriteLine("Grade D");
+        }
+        else if (marks >= 33)
+        {
+            Console.WriteLine("Grade E");
+        }
+        else
+        {
+            Console.WriteLine("Fail");
+        }
+    }
+}
+
+
+--- 18. Electricity Bill (sample slabs) ---
+// 0-100 units   : Rs 5 per unit
+// 101-200 units : Rs 7 per unit
+// 201-300 units : Rs 10 per unit
+// Above 300     : Rs 12 per unit
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int units;
+        double bill;
+
+        Console.Write("Enter Units Consumed: ");
+        units = Convert.ToInt32(Console.ReadLine());
+
+        if (units <= 100)
+        {
+            bill = units * 5;
+        }
+        else if (units <= 200)
+        {
+            bill = (100 * 5) + (units - 100) * 7;
+        }
+        else if (units <= 300)
+        {
+            bill = (100 * 5) + (100 * 7) + (units - 200) * 10;
+        }
+        else
+        {
+            bill = (100 * 5) + (100 * 7) + (100 * 10) + (units - 300) * 12;
+        }
+
+        Console.WriteLine("Electricity Bill = Rs " + bill);
+    }
+}
+
+
+--- 19. Employee Bonus (salary and experience) ---
+// Experience above 5 years  : 20% of salary
+// Experience 3 to 5 years   : 10% of salary
+// Experience below 3 years  : 5% of salary
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        double salary, bonus;
+        int experience;
+
+        Console.Write("Enter Salary: ");
+        salary = Convert.ToDouble(Console.ReadLine());
+
+        Console.Write("Enter Experience (Years): ");
+        experience = Convert.ToInt32(Console.ReadLine());
+
+        if (experience > 5)
+        {
+            bonus = salary * 0.20;
+        }
+        else if (experience >= 3)
+        {
+            bonus = salary * 0.10;
+        }
+        else
+        {
+            bonus = salary * 0.05;
+        }
+
+        Console.WriteLine("Bonus = Rs " + bonus);
+    }
+}
+
+
+--- 20. Valid Triangle (using three angles) ---
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int a, b, c;
+
+        Console.Write("Enter First Angle: ");
+        a = Convert.ToInt32(Console.ReadLine());
+
+        Console.Write("Enter Second Angle: ");
+        b = Convert.ToInt32(Console.ReadLine());
+
+        Console.Write("Enter Third Angle: ");
+        c = Convert.ToInt32(Console.ReadLine());
+
+        if (a > 0 && b > 0 && c > 0 && (a + b + c) == 180)
+        {
+            Console.WriteLine("Triangle is Valid");
+        }
+        else
+        {
+            Console.WriteLine("Triangle is Not Valid");
+        }
+    }
+}
+
+
+==================================================
+ LEVEL 3: LOGICAL CONDITIONAL PROGRAMS
+==================================================
+
+--- 21. Divisible by both 5 and 11 ---
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int num;
+
+        Console.Write("Enter a Number: ");
+        num = Convert.ToInt32(Console.ReadLine());
+
+        if (num % 5 == 0 && num % 11 == 0)
+        {
+            Console.WriteLine("Number is Divisible by both 5 and 11");
+        }
+        else
+        {
+            Console.WriteLine("Number is Not Divisible by both 5 and 11");
+        }
+    }
+}
+
+
+--- 22. Two-digit, Three-digit or Four-digit ---
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int num;
+
+        Console.Write("Enter a Number: ");
+        num = Convert.ToInt32(Console.ReadLine());
+
+        num = Math.Abs(num);
+
+        if (num >= 10 && num <= 99)
+        {
+            Console.WriteLine("Two-Digit Number");
+        }
+        else if (num >= 100 && num <= 999)
+        {
+            Console.WriteLine("Three-Digit Number");
+        }
+        else if (num >= 1000 && num <= 9999)
+        {
+            Console.WriteLine("Four-Digit Number");
+        }
+        else
+        {
+            Console.WriteLine("Number is Not Two, Three or Four Digit");
+        }
+    }
+}
+
+
+--- 23. Equilateral, Isosceles or Scalene ---
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int a, b, c;
+
+        Console.Write("Enter First Side: ");
+        a = Convert.ToInt32(Console.ReadLine());
+
+        Console.Write("Enter Second Side: ");
+        b = Convert.ToInt32(Console.ReadLine());
+
+        Console.Write("Enter Third Side: ");
+        c = Convert.ToInt32(Console.ReadLine());
+
+        if (a + b > c && a + c > b && b + c > a)
+        {
+            if (a == b && b == c)
+            {
+                Console.WriteLine("Equilateral Triangle");
+            }
+            else if (a == b || b == c || a == c)
+            {
+                Console.WriteLine("Isosceles Triangle");
+            }
+            else
+            {
+                Console.WriteLine("Scalene Triangle");
+            }
+        }
+        else
+        {
+            Console.WriteLine("Triangle is Not Valid");
+        }
+    }
+}
+
+
+--- 24. Profit or Loss ---
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        double cp, sp;
+
+        Console.Write("Enter Cost Price: ");
+        cp = Convert.ToDouble(Console.ReadLine());
+
+        Console.Write("Enter Selling Price: ");
+        sp = Convert.ToDouble(Console.ReadLine());
+
+        if (sp > cp)
+        {
+            Console.WriteLine("Profit = Rs " + (sp - cp));
+        }
+        else if (cp > sp)
+        {
+            Console.WriteLine("Loss = Rs " + (cp - sp));
+        }
+        else
+        {
+            Console.WriteLine("No Profit No Loss");
+        }
+    }
+}
+
+
+--- 25. Discount According to Purchase Amount ---
+// 10000 or more : 20% discount
+// 5000 or more  : 10% discount
+// 2000 or more  : 5% discount
+// Below 2000    : No discount
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        double amount, discount, finalAmount;
+
+        Console.Write("Enter Purchase Amount: ");
+        amount = Convert.ToDouble(Console.ReadLine());
+
+        if (amount >= 10000)
+        {
+            discount = amount * 0.20;
+        }
+        else if (amount >= 5000)
+        {
+            discount = amount * 0.10;
+        }
+        else if (amount >= 2000)
+        {
+            discount = amount * 0.05;
+        }
+        else
+        {
+            discount = 0;
+        }
+
+        finalAmount = amount - discount;
+
+        Console.WriteLine("Discount = Rs " + discount);
+        Console.WriteLine("Final Amount = Rs " + finalAmount);
+    }
+}
+
+
+--- 26. Bank Loan Eligibility (age and salary) ---
+// Eligible if age is 21 to 60 AND monthly salary is 25000 or more
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int age;
+        double salary;
+
+        Console.Write("Enter Age: ");
+        age = Convert.ToInt32(Console.ReadLine());
+
+        Console.Write("Enter Monthly Salary: ");
+        salary = Convert.ToDouble(Console.ReadLine());
+
+        if (age >= 21 && age <= 60 && salary >= 25000)
+        {
+            Console.WriteLine("Eligible for Bank Loan");
+        }
+        else
+        {
+            Console.WriteLine("Not Eligible for Bank Loan");
+        }
+    }
+}
+
+
+--- 27. Divisible by 2, 3 or both ---
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int num;
+
+        Console.Write("Enter a Number: ");
+        num = Convert.ToInt32(Console.ReadLine());
+
+        if (num % 2 == 0 && num % 3 == 0)
+        {
+            Console.WriteLine("Number is Divisible by both 2 and 3");
+        }
+        else if (num % 2 == 0)
+        {
+            Console.WriteLine("Number is Divisible by 2 only");
+        }
+        else if (num % 3 == 0)
+        {
+            Console.WriteLine("Number is Divisible by 3 only");
+        }
+        else
+        {
+            Console.WriteLine("Number is Not Divisible by 2 or 3");
+        }
+    }
+}
+
+
+--- 28. Income Tax According to Annual Income ---
+// Up to 3,00,000        : No tax
+// 3,00,001 - 6,00,000   : 5% on income above 3,00,000
+// 6,00,001 - 9,00,000   : 15,000 + 10% on income above 6,00,000
+// 9,00,001 - 12,00,000  : 45,000 + 15% on income above 9,00,000
+// Above 12,00,000       : 90,000 + 20% on income above 12,00,000
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        double income, tax;
+
+        Console.Write("Enter Annual Income: ");
+        income = Convert.ToDouble(Console.ReadLine());
+
+        if (income <= 300000)
+        {
+            tax = 0;
+        }
+        else if (income <= 600000)
+        {
+            tax = (income - 300000) * 0.05;
+        }
+        else if (income <= 900000)
+        {
+            tax = 15000 + (income - 600000) * 0.10;
+        }
+        else if (income <= 1200000)
+        {
+            tax = 45000 + (income - 900000) * 0.15;
+        }
+        else
+        {
+            tax = 90000 + (income - 1200000) * 0.20;
+        }
+
+        Console.WriteLine("Income Tax = Rs " + tax);
+    }
+}
+
+
+--- 29. Child, Teenager, Adult or Senior Citizen ---
+// 0-12 Child, 13-19 Teenager, 20-59 Adult, 60 and above Senior Citizen
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int age;
+
+        Console.Write("Enter Age: ");
+        age = Convert.ToInt32(Console.ReadLine());
+
+        if (age < 0)
+        {
+            Console.WriteLine("Invalid Age");
+        }
+        else if (age <= 12)
+        {
+            Console.WriteLine("Child");
+        }
+        else if (age <= 19)
+        {
+            Console.WriteLine("Teenager");
+        }
+        else if (age <= 59)
+        {
+            Console.WriteLine("Adult");
+        }
+        else
+        {
+            Console.WriteLine("Senior Citizen");
+        }
+    }
+}
+
+
+--- 30. Three Numbers Equal or Different ---
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int a, b, c;
+
+        Console.Write("Enter First Number: ");
+        a = Convert.ToInt32(Console.ReadLine());
+
+        Console.Write("Enter Second Number: ");
+        b = Convert.ToInt32(Console.ReadLine());
+
+        Console.Write("Enter Third Number: ");
+        c = Convert.ToInt32(Console.ReadLine());
+
+        if (a == b && b == c)
+        {
+            Console.WriteLine("All Three Numbers Are Equal");
+        }
+        else
+        {
+            Console.WriteLine("All Three Numbers Are Different or Not Equal");
+        }
+    }
+}
+
+
+-----31-simple-claulators-switch----
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int num1, num2;
+        char op;
+
+        Console.Write("Enter First Number: ");
+        num1 = Convert.ToInt32(Console.ReadLine());
+
+        Console.Write("Enter Second Number: ");
+        num2 = Convert.ToInt32(Console.ReadLine());
+
+        Console.Write("Enter Operator (+, -, *, /): ");
+        op = Convert.ToChar(Console.ReadLine());
+
+        switch (op)
+        {
+            case '+':
+                Console.WriteLine("Addition = " + (num1 + num2));
+                break;
+
+            case '-':
+                Console.WriteLine("Subtraction = " + (num1 - num2));
+                break;
+
+            case '*':
+                Console.WriteLine("Multiplication = " + (num1 * num2));
+                break;
+
+            case '/':
+                if (num2 != 0)
+                    Console.WriteLine("Division = " + ((double)num1 / num2));
+                else
+                    Console.WriteLine("Cannot divide by zero");
+                break;
+
+            default:
+                Console.WriteLine("Invalid Operator!");
+                break;
+        }
+
+        Console.ReadKey();
+    }
+}
+
+----32-simple day 1 to 7 switch statement
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int day;
+
+        Console.Write("Enter Day Number (1-7): ");
+        day = Convert.ToInt32(Console.ReadLine());
+
+        switch (day)
+        {
+            case 1:
+                Console.WriteLine("Monday");
+                break;
+
+            case 2:
+                Console.WriteLine("Tuesday");
+                break;
+
+            case 3:
+                Console.WriteLine("Wednesday");
+                break;
+
+            case 4:
+                Console.WriteLine("Thursday");
+                break;
+
+            case 5:
+                Console.WriteLine("Friday");
+                break;
+
+            case 6:
+                Console.WriteLine("Saturday");
+                break;
+
+            case 7:
+                Console.WriteLine("Sunday");
+                break;
+
+            default:
+                Console.WriteLine("Invalid Day Number!");
+                break;
+        }
+
+        Console.ReadKey();
+    }
+}
+33-print month date using switch statement
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int month;
+
+        Console.Write("Enter Month Number (1-12): ");
+        month = Convert.ToInt32(Console.ReadLine());
+
+        switch (month)
+        {
+            case 1:
+                Console.WriteLine("January");
+                break;
+
+            case 2:
+                Console.WriteLine("February");
+                break;
+
+            case 3:
+                Console.WriteLine("March");
+                break;
+
+            case 4:
+                Console.WriteLine("April");
+                break;
+
+            case 5:
+                Console.WriteLine("May");
+                break;
+
+            case 6:
+                Console.WriteLine("June");
+                break;
+
+            case 7:
+                Console.WriteLine("July");
+                break;
+
+            case 8:
+                Console.WriteLine("August");
+                break;
+
+            case 9:
+                Console.WriteLine("September");
+                break;
+
+            case 10:
+                Console.WriteLine("October");
+                break;
+
+            case 11:
+                Console.WriteLine("November");
+                break;
+
+            case 12:
+                Console.WriteLine("December");
+                break;
+
+            default:
+                Console.WriteLine("Invalid Month Number!");
+                break;
+        }
+
+        Console.ReadKey();
+    }
+}
+34-day-30 or 31   ------------------
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter Month Number (1-12): ");
+        int month = Convert.ToInt32(Console.ReadLine());
+
+        Console.Write("Enter Year: ");
+        int year = Convert.ToInt32(Console.ReadLine());
+
+        switch (month)
+        {
+            case 1:
+            case 3:
+            case 5:
+            case 7:
+            case 8:
+            case 10:
+            case 12:
+                Console.WriteLine("This month has 31 days.");
+                break;
+
+            case 4:
+            case 6:
+            case 9:
+            case 11:
+                Console.WriteLine("This month has 30 days.");
+                break;
+
+            case 2:
+                if (DateTime.IsLeapYear(year))
+                {
+                    Console.WriteLine("February has 29 days.");
+                }
+                else
+                {
+                    Console.WriteLine("February has 28 days.");
+                }
+                break;
+
+            default:
+                Console.WriteLine("Invalid Month Number!");
+                break;
+        }
+    }
+}
+35-circle radious-------------------
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int choice;
+        double area;
+
+        Console.WriteLine("===== AREA CALCULATOR =====");
+        Console.WriteLine("1. Area of Circle");
+        Console.WriteLine("2. Area of Rectangle");
+        Console.WriteLine("3. Area of Square");
+        Console.WriteLine("4. Area of Triangle");
+
+        Console.Write("Enter Your Choice: ");
+        choice = Convert.ToInt32(Console.ReadLine());
+
+        switch (choice)
+        {
+            case 1:
+                Console.Write("Enter Radius: ");
+                double r = Convert.ToDouble(Console.ReadLine());
+
+                area = Math.PI * r * r;
+                Console.WriteLine("Area of Circle = " + area);
+                break;
+
+            case 2:
+                Console.Write("Enter Length: ");
+                double l = Convert.ToDouble(Console.ReadLine());
+
+                Console.Write("Enter Width: ");
+                double w = Convert.ToDouble(Console.ReadLine());
+
+                area = l * w;
+                Console.WriteLine("Area of Rectangle = " + area);
+                break;
+
+            case 3:
+                Console.Write("Enter Side: ");
+                double s = Convert.ToDouble(Console.ReadLine());
+
+                area = s * s;
+                Console.WriteLine("Area of Square = " + area);
+                break;
+
+            case 4:
+                Console.Write("Enter Base: ");
+                double b = Convert.ToDouble(Console.ReadLine());
+
+                Console.Write("Enter Height: ");
+                double h = Convert.ToDouble(Console.ReadLine());
+
+                area = 0.5 * b * h;
+                Console.WriteLine("Area of Triangle = " + area);
+                break;
+
+            default:
+                Console.WriteLine("Invalid Choice!");
+                break;
+        }
+    }
+}
+36---temperature cel to ferenhite and ferenhite to celcious
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int choice;
+        double temp, result;
+
+        Console.WriteLine("===== TEMPERATURE CONVERTER =====");
+        Console.WriteLine("1. Celsius to Fahrenheit");
+        Console.WriteLine("2. Fahrenheit to Celsius");
+
+        Console.Write("Enter Your Choice: ");
+        choice = Convert.ToInt32(Console.ReadLine());
+
+        switch (choice)
+        {
+            case 1:
+                Console.Write("Enter Temperature in Celsius: ");
+                temp = Convert.ToDouble(Console.ReadLine());
+
+                result = (temp * 9 / 5) + 32;
+
+                Console.WriteLine("Temperature in Fahrenheit = " + result);
+                break;
+
+            case 2:
+                Console.Write("Enter Temperature in Fahrenheit: ");
+                temp = Convert.ToDouble(Console.ReadLine());
+
+                result = (temp - 32) * 5 / 9;
+
+                Console.WriteLine("Temperature in Celsius = " + result);
+                break;
+
+            default:
+                Console.WriteLine("Invalid Choice!");
+                break;
+        }
+    }
+}
+--37-Atm-Deposit-----------------
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        double balance = 5000;
+        double amount;
+        int choice;
+
+        Console.WriteLine("===== ATM MENU =====");
+        Console.WriteLine("1. Check Balance");
+        Console.WriteLine("2. Deposit");
+        Console.WriteLine("3. Withdraw");
+        Console.WriteLine("4. Exit");
+
+        Console.Write("Enter Your Choice: ");
+        choice = Convert.ToInt32(Console.ReadLine());
+
+        switch (choice)
+        {
+            case 1:
+                Console.WriteLine("Your Balance = " + balance);
+                break;
+
+            case 2:
+                Console.Write("Enter Deposit Amount: ");
+                amount = Convert.ToDouble(Console.ReadLine());
+
+                if (amount > 0)
+                {
+                    balance = balance + amount;
+                    Console.WriteLine("Amount Deposited Successfully!");
+                    Console.WriteLine("Current Balance = " + balance);
+                }
+                else
+                {
+                    Console.WriteLine("Invalid Amount!");
+                }
+                break;
+
+            case 3:
+                Console.Write("Enter Withdraw Amount: ");
+                amount = Convert.ToDouble(Console.ReadLine());
+
+                if (amount > 0 && amount <= balance)
+                {
+                    balance = balance - amount;
+                    Console.WriteLine("Please Collect Your Cash.");
+                    Console.WriteLine("Remaining Balance = " + balance);
+                }
+                else
+                {
+                    Console.WriteLine("Insufficient Balance or Invalid Amount!");
+                }
+                break;
+
+            case 4:
+                Console.WriteLine("Thank You for Using ATM!");
+                break;
+
+            default:
+                Console.WriteLine("Invalid Choice!");
+                break;
+        }
+    }
+}
+--38-subject name according code---
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int code;
+
+        Console.WriteLine("===== SUBJECT MENU =====");
+        Console.WriteLine("101. English");
+        Console.WriteLine("102. Hindi");
+        Console.WriteLine("103. Mathematics");
+        Console.WriteLine("104. Science");
+        Console.WriteLine("105. Computer");
+
+        Console.Write("Enter Subject Code: ");
+        code = Convert.ToInt32(Console.ReadLine());
+
+        switch (code)
+        {
+            case 101:
+                Console.WriteLine("Subject Name: English");
+                break;
+
+            case 102:
+                Console.WriteLine("Subject Name: Hindi");
+                break;
+
+            case 103:
+                Console.WriteLine("Subject Name: Mathematics");
+                break;
+
+            case 104:
+                Console.WriteLine("Subject Name: Science");
+                break;
+
+            case 105:
+                Console.WriteLine("Subject Name: Computer");
+                break;
+
+            default:
+                Console.WriteLine("Invalid Subject Code!");
+                break;
+        }
+    }
+}
+39-menu-driven-arthmatic
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int choice;
+        double a, b, result;
+
+        Console.WriteLine("===== ARITHMETIC CALCULATOR =====");
+        Console.WriteLine("1. Addition");
+        Console.WriteLine("2. Subtraction");
+        Console.WriteLine("3. Multiplication");
+        Console.WriteLine("4. Division");
+        Console.WriteLine("5. Modulus");
+
+        Console.Write("Enter Your Choice: ");
+        choice = Convert.ToInt32(Console.ReadLine());
+
+        Console.Write("Enter First Number: ");
+        a = Convert.ToDouble(Console.ReadLine());
+
+        Console.Write("Enter Second Number: ");
+        b = Convert.ToDouble(Console.ReadLine());
+
+        switch (choice)
+        {
+            case 1:
+                result = a + b;
+                Console.WriteLine("Addition = " + result);
+                break;
+
+            case 2:
+                result = a - b;
+                Console.WriteLine("Subtraction = " + result);
+                break;
+
+            case 3:
+                result = a * b;
+                Console.WriteLine("Multiplication = " + result);
+                break;
+
+            case 4:
+                if (b != 0)
+                {
+                    result = a / b;
+                    Console.WriteLine("Division = " + result);
+                }
+                else
+                {
+                    Console.WriteLine("Cannot Divide by Zero!");
+                }
+                break;
+
+            case 5:
+                if (b != 0)
+                {
+                    result = a % b;
+                    Console.WriteLine("Modulus = " + result);
+                }
+                else
+                {
+                    Console.WriteLine("Cannot Divide by Zero!");
+                }
+                break;
+
+            default:
+                Console.WriteLine("Invalid Choice!");
+                break;
+        }
+    }
+}
+
+
+--40-trafic-light-------------
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int choice;
+
+        Console.WriteLine("===== TRAFFIC LIGHT SYSTEM =====");
+        Console.WriteLine("1. Red");
+        Console.WriteLine("2. Yellow");
+        Console.WriteLine("3. Green");
+
+        Console.Write("Enter Your Choice: ");
+        choice = Convert.ToInt32(Console.ReadLine());
+
+        switch (choice)
+        {
+            case 1:
+                Console.WriteLine("RED LIGHT - STOP!");
+                break;
+
+            case 2:
+                Console.WriteLine("YELLOW LIGHT - GET READY!");
+                break;
+
+            case 3:
+                Console.WriteLine("GREEN LIGHT - GO!");
+                break;
+
+            default:
+                Console.WriteLine("Invalid Choice!");
+                break;
+        }
+    }
+}

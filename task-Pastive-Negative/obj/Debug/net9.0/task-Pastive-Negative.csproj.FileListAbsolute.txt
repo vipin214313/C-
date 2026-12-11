@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-Pastive-Negative\bin\Debug\net9.0\task-Pastive-Negative.exe
+D:\workspace\vs-code-workspace\c#\task-Pastive-Negative\bin\Debug\net9.0\task-Pastive-Negative.deps.json
+D:\workspace\vs-code-workspace\c#\task-Pastive-Negative\bin\Debug\net9.0\task-Pastive-Negative.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-Pastive-Negative\bin\Debug\net9.0\task-Pastive-Negative.dll
+D:\workspace\vs-code-workspace\c#\task-Pastive-Negative\bin\Debug\net9.0\task-Pastive-Negative.pdb
+D:\workspace\vs-code-workspace\c#\task-Pastive-Negative\obj\Debug\net9.0\task-Pastive-Negative.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-Pastive-Negative\obj\Debug\net9.0\task-Pastive-Negative.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-Pastive-Negative\obj\Debug\net9.0\task-Pastive-Negative.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-Pastive-Negative\obj\Debug\net9.0\task-Pastive-Negative.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-Pastive-Negative\obj\Debug\net9.0\task-Pastive-Negative.dll
+D:\workspace\vs-code-workspace\c#\task-Pastive-Negative\obj\Debug\net9.0\refint\task-Pastive-Negative.dll
+D:\workspace\vs-code-workspace\c#\task-Pastive-Negative\obj\Debug\net9.0\task-Pastive-Negative.pdb
+D:\workspace\vs-code-workspace\c#\task-Pastive-Negative\obj\Debug\net9.0\task-Pastive-Negative.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-Pastive-Negative\obj\Debug\net9.0\ref\task-Pastive-Negative.dll

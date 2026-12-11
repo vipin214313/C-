@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-triangles\bin\Debug\net9.0\task-triangles.exe
+D:\workspace\vs-code-workspace\c#\task-triangles\bin\Debug\net9.0\task-triangles.deps.json
+D:\workspace\vs-code-workspace\c#\task-triangles\bin\Debug\net9.0\task-triangles.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-triangles\bin\Debug\net9.0\task-triangles.dll
+D:\workspace\vs-code-workspace\c#\task-triangles\bin\Debug\net9.0\task-triangles.pdb
+D:\workspace\vs-code-workspace\c#\task-triangles\obj\Debug\net9.0\task-triangles.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-triangles\obj\Debug\net9.0\task-triangles.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-triangles\obj\Debug\net9.0\task-triangles.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-triangles\obj\Debug\net9.0\task-triangles.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-triangles\obj\Debug\net9.0\task-triangles.dll
+D:\workspace\vs-code-workspace\c#\task-triangles\obj\Debug\net9.0\refint\task-triangles.dll
+D:\workspace\vs-code-workspace\c#\task-triangles\obj\Debug\net9.0\task-triangles.pdb
+D:\workspace\vs-code-workspace\c#\task-triangles\obj\Debug\net9.0\task-triangles.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-triangles\obj\Debug\net9.0\ref\task-triangles.dll

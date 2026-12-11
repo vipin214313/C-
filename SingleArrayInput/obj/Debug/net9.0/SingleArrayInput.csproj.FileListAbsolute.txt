@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\SingleArrayInput\bin\Debug\net9.0\SingleArrayInput.exe
+D:\workspace\vs-code-workspace\c#\SingleArrayInput\bin\Debug\net9.0\SingleArrayInput.deps.json
+D:\workspace\vs-code-workspace\c#\SingleArrayInput\bin\Debug\net9.0\SingleArrayInput.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\SingleArrayInput\bin\Debug\net9.0\SingleArrayInput.dll
+D:\workspace\vs-code-workspace\c#\SingleArrayInput\bin\Debug\net9.0\SingleArrayInput.pdb
+D:\workspace\vs-code-workspace\c#\SingleArrayInput\obj\Debug\net9.0\SingleArrayInput.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\SingleArrayInput\obj\Debug\net9.0\SingleArrayInput.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\SingleArrayInput\obj\Debug\net9.0\SingleArrayInput.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\SingleArrayInput\obj\Debug\net9.0\SingleArrayInput.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\SingleArrayInput\obj\Debug\net9.0\SingleArrayInput.dll
+D:\workspace\vs-code-workspace\c#\SingleArrayInput\obj\Debug\net9.0\refint\SingleArrayInput.dll
+D:\workspace\vs-code-workspace\c#\SingleArrayInput\obj\Debug\net9.0\SingleArrayInput.pdb
+D:\workspace\vs-code-workspace\c#\SingleArrayInput\obj\Debug\net9.0\SingleArrayInput.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\SingleArrayInput\obj\Debug\net9.0\ref\SingleArrayInput.dll

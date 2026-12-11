@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-vote\bin\Debug\net9.0\task-vote.exe
+D:\workspace\vs-code-workspace\c#\task-vote\bin\Debug\net9.0\task-vote.deps.json
+D:\workspace\vs-code-workspace\c#\task-vote\bin\Debug\net9.0\task-vote.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-vote\bin\Debug\net9.0\task-vote.dll
+D:\workspace\vs-code-workspace\c#\task-vote\bin\Debug\net9.0\task-vote.pdb
+D:\workspace\vs-code-workspace\c#\task-vote\obj\Debug\net9.0\task-vote.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-vote\obj\Debug\net9.0\task-vote.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-vote\obj\Debug\net9.0\task-vote.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-vote\obj\Debug\net9.0\task-vote.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-vote\obj\Debug\net9.0\task-vote.dll
+D:\workspace\vs-code-workspace\c#\task-vote\obj\Debug\net9.0\refint\task-vote.dll
+D:\workspace\vs-code-workspace\c#\task-vote\obj\Debug\net9.0\task-vote.pdb
+D:\workspace\vs-code-workspace\c#\task-vote\obj\Debug\net9.0\task-vote.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-vote\obj\Debug\net9.0\ref\task-vote.dll

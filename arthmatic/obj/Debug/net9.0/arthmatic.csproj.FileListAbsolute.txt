@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\arthmatic\bin\Debug\net9.0\arthmatic.exe
+D:\workspace\vs-code-workspace\c#\arthmatic\bin\Debug\net9.0\arthmatic.deps.json
+D:\workspace\vs-code-workspace\c#\arthmatic\bin\Debug\net9.0\arthmatic.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\arthmatic\bin\Debug\net9.0\arthmatic.dll
+D:\workspace\vs-code-workspace\c#\arthmatic\bin\Debug\net9.0\arthmatic.pdb
+D:\workspace\vs-code-workspace\c#\arthmatic\obj\Debug\net9.0\arthmatic.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\arthmatic\obj\Debug\net9.0\arthmatic.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\arthmatic\obj\Debug\net9.0\arthmatic.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\arthmatic\obj\Debug\net9.0\arthmatic.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\arthmatic\obj\Debug\net9.0\arthmatic.dll
+D:\workspace\vs-code-workspace\c#\arthmatic\obj\Debug\net9.0\refint\arthmatic.dll
+D:\workspace\vs-code-workspace\c#\arthmatic\obj\Debug\net9.0\arthmatic.pdb
+D:\workspace\vs-code-workspace\c#\arthmatic\obj\Debug\net9.0\arthmatic.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\arthmatic\obj\Debug\net9.0\ref\arthmatic.dll

@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoDecimal\bin\Debug\net9.0\ConvertStringIntoDecimal.exe
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoDecimal\bin\Debug\net9.0\ConvertStringIntoDecimal.deps.json
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoDecimal\bin\Debug\net9.0\ConvertStringIntoDecimal.runtimeconfig.json
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoDecimal\bin\Debug\net9.0\ConvertStringIntoDecimal.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoDecimal\bin\Debug\net9.0\ConvertStringIntoDecimal.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoDecimal\obj\Debug\net9.0\ConvertStringIntoDecimal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoDecimal\obj\Debug\net9.0\ConvertStringIntoDecimal.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoDecimal\obj\Debug\net9.0\ConvertStringIntoDecimal.AssemblyInfo.cs
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoDecimal\obj\Debug\net9.0\ConvertStringIntoDecimal.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoDecimal\obj\Debug\net9.0\ConvertStringIntoDecimal.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoDecimal\obj\Debug\net9.0\refint\ConvertStringIntoDecimal.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoDecimal\obj\Debug\net9.0\ConvertStringIntoDecimal.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoDecimal\obj\Debug\net9.0\ConvertStringIntoDecimal.genruntimeconfig.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoDecimal\obj\Debug\net9.0\ref\ConvertStringIntoDecimal.dll

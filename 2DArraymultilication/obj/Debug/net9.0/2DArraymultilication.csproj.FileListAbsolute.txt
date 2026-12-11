@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\2DArraymultilication\bin\Debug\net9.0\2DArraymultilication.exe
+D:\workspace\vs-code-workspace\c#\2DArraymultilication\bin\Debug\net9.0\2DArraymultilication.deps.json
+D:\workspace\vs-code-workspace\c#\2DArraymultilication\bin\Debug\net9.0\2DArraymultilication.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\2DArraymultilication\bin\Debug\net9.0\2DArraymultilication.dll
+D:\workspace\vs-code-workspace\c#\2DArraymultilication\bin\Debug\net9.0\2DArraymultilication.pdb
+D:\workspace\vs-code-workspace\c#\2DArraymultilication\obj\Debug\net9.0\2DArraymultilication.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\2DArraymultilication\obj\Debug\net9.0\2DArraymultilication.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\2DArraymultilication\obj\Debug\net9.0\2DArraymultilication.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\2DArraymultilication\obj\Debug\net9.0\2DArraymultilication.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\2DArraymultilication\obj\Debug\net9.0\2DArraymultilication.dll
+D:\workspace\vs-code-workspace\c#\2DArraymultilication\obj\Debug\net9.0\refint\2DArraymultilication.dll
+D:\workspace\vs-code-workspace\c#\2DArraymultilication\obj\Debug\net9.0\2DArraymultilication.pdb
+D:\workspace\vs-code-workspace\c#\2DArraymultilication\obj\Debug\net9.0\2DArraymultilication.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\2DArraymultilication\obj\Debug\net9.0\ref\2DArraymultilication.dll

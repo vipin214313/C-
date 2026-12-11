@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-capitals\bin\Debug\net9.0\task-capitals.exe
+D:\workspace\vs-code-workspace\c#\task-capitals\bin\Debug\net9.0\task-capitals.deps.json
+D:\workspace\vs-code-workspace\c#\task-capitals\bin\Debug\net9.0\task-capitals.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-capitals\bin\Debug\net9.0\task-capitals.dll
+D:\workspace\vs-code-workspace\c#\task-capitals\bin\Debug\net9.0\task-capitals.pdb
+D:\workspace\vs-code-workspace\c#\task-capitals\obj\Debug\net9.0\task-capitals.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-capitals\obj\Debug\net9.0\task-capitals.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-capitals\obj\Debug\net9.0\task-capitals.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-capitals\obj\Debug\net9.0\task-capitals.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-capitals\obj\Debug\net9.0\task-capitals.dll
+D:\workspace\vs-code-workspace\c#\task-capitals\obj\Debug\net9.0\refint\task-capitals.dll
+D:\workspace\vs-code-workspace\c#\task-capitals\obj\Debug\net9.0\task-capitals.pdb
+D:\workspace\vs-code-workspace\c#\task-capitals\obj\Debug\net9.0\task-capitals.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-capitals\obj\Debug\net9.0\ref\task-capitals.dll

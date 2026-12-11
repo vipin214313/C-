@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-smallest\bin\Debug\net9.0\task-smallest.exe
+D:\workspace\vs-code-workspace\c#\task-smallest\bin\Debug\net9.0\task-smallest.deps.json
+D:\workspace\vs-code-workspace\c#\task-smallest\bin\Debug\net9.0\task-smallest.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-smallest\bin\Debug\net9.0\task-smallest.dll
+D:\workspace\vs-code-workspace\c#\task-smallest\bin\Debug\net9.0\task-smallest.pdb
+D:\workspace\vs-code-workspace\c#\task-smallest\obj\Debug\net9.0\task-smallest.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-smallest\obj\Debug\net9.0\task-smallest.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-smallest\obj\Debug\net9.0\task-smallest.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-smallest\obj\Debug\net9.0\task-smallest.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-smallest\obj\Debug\net9.0\task-smallest.dll
+D:\workspace\vs-code-workspace\c#\task-smallest\obj\Debug\net9.0\refint\task-smallest.dll
+D:\workspace\vs-code-workspace\c#\task-smallest\obj\Debug\net9.0\task-smallest.pdb
+D:\workspace\vs-code-workspace\c#\task-smallest\obj\Debug\net9.0\task-smallest.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-smallest\obj\Debug\net9.0\ref\task-smallest.dll

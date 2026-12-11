@@ -1,0 +1,338 @@
+1.Write a C# program to convert String into Integer using user input.
+namespace ConvertStringToInt
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("Enter a Number in String Value:");
+            string str = Console.ReadLine();
+            int num = int.Parse(str);
+            Console.WriteLine("After Convert = " + num);
+            Console.WriteLine("Type = " + num.GetType());
+        }
+    }
+}
+==========================================================================================
+2.Write a C# program to convert String into Double.
+namespace ConvertStringintoDobule
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("Enter a Number in String");
+            string str = Console.ReadLine();
+            double num = double.Parse(str);
+            Console.WriteLine("After convert = " + num);
+            Console.WriteLine("Type = " + num.GetType());
+        }
+    }
+}
+============================================================================================
+3.Write a C# program to convert String into Float.
+namespace ConvertStringIntoFloat
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Enter a Number in String");
+            string str = Console.ReadLine();
+            float num = float.Parse(str);
+            Console.WriteLine("After Convert = " + num);
+            Console.WriteLine("Type = " + num.GetType());
+        }
+    }
+}
+==============================================================================================
+4.Write a C# program to convert Integer into Double.
+namespace ConvertIntintodouble
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Enter a Number in Integer:");
+            int num = int.Parse(Console.ReadLine());
+            double dnum = num;
+            Console.WriteLine("Integer Value = " + num);
+            Console.WriteLine("double value = " + dnum);
+            Console.WriteLine("Type = " + dnum.GetType());
+        }
+    }
+}
+==========================================================================================
+5.Write a C# program to convert Double into Integer.
+namespace ConvertDoubleintoInteger
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Enter a Number in Dobule :");
+            double dnum = double.Parse(Console.ReadLine());
+            int num = (int)dnum;
+            Console.WriteLine("Double Value = " + dnum);
+            Console.WriteLine(" Integer Value = " +num);
+            Console.WriteLine("Type = " + num.GetType());
+        }
+    }
+}
+===============================================================================================
+6.Write a C# program to convert Integer into Float.
+namespace ConvertIntegerIntoFloat
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Enter a Number in Integer");
+            int num = int.Parse(Console.ReadLine());
+            float fnum = num;
+            Console.WriteLine("Integer Value = " + num);
+            Console.WriteLine("Float Value = " + fnum);
+            Console.WriteLine("Type = " + fnum.GetType());
+        }
+    }
+}
+==================================================================================================
+7.Write a C# program to convert Float into Integer.
+namespace ConvertfloatIntoInteger
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Enter a Number in Float:");
+            float fnum = float.Parse(Console.ReadLine());
+            int num = (int)fnum;
+            Console.WriteLine("Float Value = " + fnum);
+            Console.WriteLine("Integer Value = " + num);
+            Console.WriteLine("Type = " + num.GetType());
+        }
+    }
+}
+=========================================================================================
+8.Write a C# program to convert Integer into String.
+namespace ConvertIntegerIntoString
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Enter a Number in Integer:");
+            int num = int.Parse(Console.ReadLine());
+            string str = num.ToString();
+            Console.WriteLine("Integer value = " + num);
+            Console.WriteLine("String Value = " + str);
+            Console.WriteLine("Type = " + str.GetType());
+        }
+    }
+}
+===================================================================================
+9.Write a C# program to convert Double into String.
+namespace ConvertDoubleIntoString
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Enter a Number in Double :");
+            double dnum = double.Parse(Console.ReadLine());
+            string str = dnum.ToString();
+            Console.WriteLine("Double Value = " + dnum);
+            Console.WriteLine("String Value = " + str);
+            Console.WriteLine("Type = " + str.GetType());
+        }
+    }
+}
+=======================================================================================
+10.Write a C# program to convert String into Boolean.
+namespace ConvertStringIntoBoolean
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Enter True or False :");
+            string str = Console.ReadLine();
+            bool b = bool.Parse(str);
+            Console.WriteLine("String Value = " + str);
+            Console.WriteLine("Boolean Value = " + b);
+            Console.WriteLine("Type = " + b.GetType());
+        }
+    }
+}
+========================================================================================
+11.Write a C# program to convert Character into Integer.
+namespace ConvertCharIntoInteger
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Enter a Character :");
+            char ch = char.Parse(Console.ReadLine());
+            int num = (int)ch;
+            Console.WriteLine("Character Value = " + ch);
+            Console.WriteLine("Integer Value = " + num);
+            Console.WriteLine("Type = " + num.GetType());
+        }
+    }
+}
+===============================================================================================
+12.Write a C# program to convert Integer into Character.
+namespace ConvertIntegerIntoChar
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Enter a Number in Integer : ");
+            int num = int.Parse(Console.ReadLine());
+            char ch = (char)num;
+            Console.WriteLine("Integer Value = " + num);
+            Console.WriteLine("Character Value = " + ch);
+            Console.WriteLine("Type = " + ch.GetType());
+        }
+    }
+}
+==============================================================================================
+13.Write a C# program to convert String into Long.
+namespace ConvertstringIntolong
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Enter a Number in String");
+            string str = Console.ReadLine();
+            long num = long.Parse(str);
+            Console.WriteLine("String Value = " + str);
+            Console.WriteLine("Long Value = " + num);
+            Console.WriteLine("Type = " + num.GetType());
+        }
+    }
+}
+=============================================================================
+14.Write a C# program to convert Long into Double.
+namespace ConvertLongIntoDouble
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Enter a Number in long");
+            long num = long.Parse(Console.ReadLine());
+            double dnum = (double)num;
+            Console.WriteLine("Long Value = " + num);
+            Console.WriteLine("Double Value = " + dnum);
+            Console.WriteLine("Type = " + dnum.GetType());
+
+        }
+    }
+}
+======================================================================================
+15.Write a C# program to convert String into Decimal.
+namespace ConvertStringIntoDecimal
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Enter a Number in String");
+            string str = Console.ReadLine();
+            decimal num = decimal.Parse(str);
+            Console.WriteLine("String Value = " + str);
+            Console.WriteLine("Decimal Value = " + num);
+            Console.WriteLine("Type = " + num.GetType());
+        }
+    }
+}
+============================================================================================
+16.Write a C# program to convert Decimal into Integer.
+namespace ConvertDecimalIntoInteger
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Enter a Number in Decimal :");
+            decimal dnum = decimal.Parse(Console.ReadLine());
+            int num = (int)dnum;
+            Console.WriteLine("Decimal Value = " + dnum);
+            Console.WriteLine("Integer Value = " + num);
+            Console.WriteLine("Type = " + num.GetType());
+        }
+    }
+============================================================================================
+17.Write a C# program to convert Integer into Byte.
+namespace ConvertIntegerIntoByte
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Enter a Number in Integer :");
+            int num = int.Parse(Console.ReadLine());
+            byte b = (byte)num;
+            Console.WriteLine("Integer Value = " + num);
+            Console.WriteLine("Byte Value = " + b);
+            Console.WriteLine("Type = " + b.GetType());
+        }
+    }
+}
+================================================================================
+18.Write a C# program to convert String into Short.
+namespace ConvertStringIntoShort
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Enter a Number :");
+            string str = Console.ReadLine();
+            short num = short.Parse(str);
+            Console.WriteLine("String Value = " + str);
+            Console.WriteLine("Short Value = " + num);
+            Console.WriteLine("Type = " + num.GetType());
+        }
+    }
+}
+=========================================================================
+19.Write a C# program to convert String into Integer using Parse().
+namespace ConvertStringIntoIntegerUsingParse
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Enter a Number :");
+            string str = Console.ReadLine();
+            int num = int.Parse(str);
+            Console.WriteLine("String Value = " + str);
+            Console.WriteLine("Integer Value = " + num);
+            Console.WriteLine("Type = " + num.GetType());
+        }
+    }
+}
+=================================================================================
+20.Write a C# program to convert String into Integer using TryParse().
+namespace ConvertStringIntoIntegerUsingTryParse
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Enter a Number :");
+            string str = Console.ReadLine();
+            bool result = int.TryParse(str, out int num);
+            Console.WriteLine("String Value = " + str);
+            Console.WriteLine("Result = " + result);
+            Console.WriteLine("Integer Value = " + num);
+            Console.WriteLine("Type = " + num.GetType());
+        }
+    }
+}
+=======================================================================================

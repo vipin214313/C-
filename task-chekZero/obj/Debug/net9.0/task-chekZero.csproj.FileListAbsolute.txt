@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-chekZero\bin\Debug\net9.0\task-chekZero.exe
+D:\workspace\vs-code-workspace\c#\task-chekZero\bin\Debug\net9.0\task-chekZero.deps.json
+D:\workspace\vs-code-workspace\c#\task-chekZero\bin\Debug\net9.0\task-chekZero.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-chekZero\bin\Debug\net9.0\task-chekZero.dll
+D:\workspace\vs-code-workspace\c#\task-chekZero\bin\Debug\net9.0\task-chekZero.pdb
+D:\workspace\vs-code-workspace\c#\task-chekZero\obj\Debug\net9.0\task-chekZero.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-chekZero\obj\Debug\net9.0\task-chekZero.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-chekZero\obj\Debug\net9.0\task-chekZero.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-chekZero\obj\Debug\net9.0\task-chekZero.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-chekZero\obj\Debug\net9.0\task-chekZero.dll
+D:\workspace\vs-code-workspace\c#\task-chekZero\obj\Debug\net9.0\refint\task-chekZero.dll
+D:\workspace\vs-code-workspace\c#\task-chekZero\obj\Debug\net9.0\task-chekZero.pdb
+D:\workspace\vs-code-workspace\c#\task-chekZero\obj\Debug\net9.0\task-chekZero.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-chekZero\obj\Debug\net9.0\ref\task-chekZero.dll

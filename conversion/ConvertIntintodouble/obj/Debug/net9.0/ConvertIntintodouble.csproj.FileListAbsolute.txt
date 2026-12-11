@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\UI technolog\ConvertIntintodouble\bin\Debug\net9.0\ConvertIntintodouble.exe
+C:\Users\DELL\Desktop\UI technolog\ConvertIntintodouble\bin\Debug\net9.0\ConvertIntintodouble.deps.json
+C:\Users\DELL\Desktop\UI technolog\ConvertIntintodouble\bin\Debug\net9.0\ConvertIntintodouble.runtimeconfig.json
+C:\Users\DELL\Desktop\UI technolog\ConvertIntintodouble\bin\Debug\net9.0\ConvertIntintodouble.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertIntintodouble\bin\Debug\net9.0\ConvertIntintodouble.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertIntintodouble\obj\Debug\net9.0\ConvertIntintodouble.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\UI technolog\ConvertIntintodouble\obj\Debug\net9.0\ConvertIntintodouble.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertIntintodouble\obj\Debug\net9.0\ConvertIntintodouble.AssemblyInfo.cs
+C:\Users\DELL\Desktop\UI technolog\ConvertIntintodouble\obj\Debug\net9.0\ConvertIntintodouble.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertIntintodouble\obj\Debug\net9.0\ConvertIntintodouble.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertIntintodouble\obj\Debug\net9.0\refint\ConvertIntintodouble.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertIntintodouble\obj\Debug\net9.0\ConvertIntintodouble.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertIntintodouble\obj\Debug\net9.0\ConvertIntintodouble.genruntimeconfig.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertIntintodouble\obj\Debug\net9.0\ref\ConvertIntintodouble.dll

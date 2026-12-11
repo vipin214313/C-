@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-SmallestNumbers\bin\Debug\net9.0\task-SmallestNumbers.exe
+D:\workspace\vs-code-workspace\c#\task-SmallestNumbers\bin\Debug\net9.0\task-SmallestNumbers.deps.json
+D:\workspace\vs-code-workspace\c#\task-SmallestNumbers\bin\Debug\net9.0\task-SmallestNumbers.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-SmallestNumbers\bin\Debug\net9.0\task-SmallestNumbers.dll
+D:\workspace\vs-code-workspace\c#\task-SmallestNumbers\bin\Debug\net9.0\task-SmallestNumbers.pdb
+D:\workspace\vs-code-workspace\c#\task-SmallestNumbers\obj\Debug\net9.0\task-SmallestNumbers.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-SmallestNumbers\obj\Debug\net9.0\task-SmallestNumbers.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-SmallestNumbers\obj\Debug\net9.0\task-SmallestNumbers.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-SmallestNumbers\obj\Debug\net9.0\task-SmallestNumbers.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-SmallestNumbers\obj\Debug\net9.0\task-SmallestNumbers.dll
+D:\workspace\vs-code-workspace\c#\task-SmallestNumbers\obj\Debug\net9.0\refint\task-SmallestNumbers.dll
+D:\workspace\vs-code-workspace\c#\task-SmallestNumbers\obj\Debug\net9.0\task-SmallestNumbers.pdb
+D:\workspace\vs-code-workspace\c#\task-SmallestNumbers\obj\Debug\net9.0\task-SmallestNumbers.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-SmallestNumbers\obj\Debug\net9.0\ref\task-SmallestNumbers.dll

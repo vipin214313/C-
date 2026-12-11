@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-charctersalphabet\bin\Debug\net9.0\task-charctersalphabet.exe
+D:\workspace\vs-code-workspace\c#\task-charctersalphabet\bin\Debug\net9.0\task-charctersalphabet.deps.json
+D:\workspace\vs-code-workspace\c#\task-charctersalphabet\bin\Debug\net9.0\task-charctersalphabet.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-charctersalphabet\bin\Debug\net9.0\task-charctersalphabet.dll
+D:\workspace\vs-code-workspace\c#\task-charctersalphabet\bin\Debug\net9.0\task-charctersalphabet.pdb
+D:\workspace\vs-code-workspace\c#\task-charctersalphabet\obj\Debug\net9.0\task-charctersalphabet.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-charctersalphabet\obj\Debug\net9.0\task-charctersalphabet.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-charctersalphabet\obj\Debug\net9.0\task-charctersalphabet.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-charctersalphabet\obj\Debug\net9.0\task-charctersalphabet.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-charctersalphabet\obj\Debug\net9.0\task-charctersalphabet.dll
+D:\workspace\vs-code-workspace\c#\task-charctersalphabet\obj\Debug\net9.0\refint\task-charctersalphabet.dll
+D:\workspace\vs-code-workspace\c#\task-charctersalphabet\obj\Debug\net9.0\task-charctersalphabet.pdb
+D:\workspace\vs-code-workspace\c#\task-charctersalphabet\obj\Debug\net9.0\task-charctersalphabet.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-charctersalphabet\obj\Debug\net9.0\ref\task-charctersalphabet.dll

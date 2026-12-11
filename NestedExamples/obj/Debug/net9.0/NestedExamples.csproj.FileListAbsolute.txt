@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\NestedExamples\bin\Debug\net9.0\NestedExamples.exe
+D:\workspace\vs-code-workspace\c#\NestedExamples\bin\Debug\net9.0\NestedExamples.deps.json
+D:\workspace\vs-code-workspace\c#\NestedExamples\bin\Debug\net9.0\NestedExamples.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\NestedExamples\bin\Debug\net9.0\NestedExamples.dll
+D:\workspace\vs-code-workspace\c#\NestedExamples\bin\Debug\net9.0\NestedExamples.pdb
+D:\workspace\vs-code-workspace\c#\NestedExamples\obj\Debug\net9.0\NestedExamples.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\NestedExamples\obj\Debug\net9.0\NestedExamples.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\NestedExamples\obj\Debug\net9.0\NestedExamples.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\NestedExamples\obj\Debug\net9.0\NestedExamples.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\NestedExamples\obj\Debug\net9.0\NestedExamples.dll
+D:\workspace\vs-code-workspace\c#\NestedExamples\obj\Debug\net9.0\refint\NestedExamples.dll
+D:\workspace\vs-code-workspace\c#\NestedExamples\obj\Debug\net9.0\NestedExamples.pdb
+D:\workspace\vs-code-workspace\c#\NestedExamples\obj\Debug\net9.0\NestedExamples.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\NestedExamples\obj\Debug\net9.0\ref\NestedExamples.dll

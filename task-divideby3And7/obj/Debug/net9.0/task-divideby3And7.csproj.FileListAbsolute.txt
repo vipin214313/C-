@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-divideby3And7\bin\Debug\net9.0\task-divideby3And7.exe
+D:\workspace\vs-code-workspace\c#\task-divideby3And7\bin\Debug\net9.0\task-divideby3And7.deps.json
+D:\workspace\vs-code-workspace\c#\task-divideby3And7\bin\Debug\net9.0\task-divideby3And7.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-divideby3And7\bin\Debug\net9.0\task-divideby3And7.dll
+D:\workspace\vs-code-workspace\c#\task-divideby3And7\bin\Debug\net9.0\task-divideby3And7.pdb
+D:\workspace\vs-code-workspace\c#\task-divideby3And7\obj\Debug\net9.0\task-divideby3And7.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-divideby3And7\obj\Debug\net9.0\task-divideby3And7.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-divideby3And7\obj\Debug\net9.0\task-divideby3And7.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-divideby3And7\obj\Debug\net9.0\task-divideby3And7.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-divideby3And7\obj\Debug\net9.0\task-divideby3And7.dll
+D:\workspace\vs-code-workspace\c#\task-divideby3And7\obj\Debug\net9.0\refint\task-divideby3And7.dll
+D:\workspace\vs-code-workspace\c#\task-divideby3And7\obj\Debug\net9.0\task-divideby3And7.pdb
+D:\workspace\vs-code-workspace\c#\task-divideby3And7\obj\Debug\net9.0\task-divideby3And7.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-divideby3And7\obj\Debug\net9.0\ref\task-divideby3And7.dll

@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-Driving\bin\Debug\net9.0\task-Driving.exe
+D:\workspace\vs-code-workspace\c#\task-Driving\bin\Debug\net9.0\task-Driving.deps.json
+D:\workspace\vs-code-workspace\c#\task-Driving\bin\Debug\net9.0\task-Driving.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-Driving\bin\Debug\net9.0\task-Driving.dll
+D:\workspace\vs-code-workspace\c#\task-Driving\bin\Debug\net9.0\task-Driving.pdb
+D:\workspace\vs-code-workspace\c#\task-Driving\obj\Debug\net9.0\task-Driving.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-Driving\obj\Debug\net9.0\task-Driving.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-Driving\obj\Debug\net9.0\task-Driving.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-Driving\obj\Debug\net9.0\task-Driving.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-Driving\obj\Debug\net9.0\task-Driving.dll
+D:\workspace\vs-code-workspace\c#\task-Driving\obj\Debug\net9.0\refint\task-Driving.dll
+D:\workspace\vs-code-workspace\c#\task-Driving\obj\Debug\net9.0\task-Driving.pdb
+D:\workspace\vs-code-workspace\c#\task-Driving\obj\Debug\net9.0\task-Driving.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-Driving\obj\Debug\net9.0\ref\task-Driving.dll

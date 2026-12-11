@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntobyte\bin\Debug\net9.0\ConvertIntegerIntobyte.exe
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntobyte\bin\Debug\net9.0\ConvertIntegerIntobyte.deps.json
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntobyte\bin\Debug\net9.0\ConvertIntegerIntobyte.runtimeconfig.json
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntobyte\bin\Debug\net9.0\ConvertIntegerIntobyte.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntobyte\bin\Debug\net9.0\ConvertIntegerIntobyte.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntobyte\obj\Debug\net9.0\ConvertIntegerIntobyte.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntobyte\obj\Debug\net9.0\ConvertIntegerIntobyte.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntobyte\obj\Debug\net9.0\ConvertIntegerIntobyte.AssemblyInfo.cs
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntobyte\obj\Debug\net9.0\ConvertIntegerIntobyte.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntobyte\obj\Debug\net9.0\ConvertIntegerIntobyte.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntobyte\obj\Debug\net9.0\refint\ConvertIntegerIntobyte.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntobyte\obj\Debug\net9.0\ConvertIntegerIntobyte.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntobyte\obj\Debug\net9.0\ConvertIntegerIntobyte.genruntimeconfig.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntobyte\obj\Debug\net9.0\ref\ConvertIntegerIntobyte.dll

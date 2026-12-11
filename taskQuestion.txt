@@ -1,0 +1,94 @@
+Today class Task C# using using conditional statements Program sbhi log complete kre
+----------------------------
+Level 1: Basic Conditional Programs
+
+
+1. Write a C# program to check whether a number is positive or negative using user input.
+
+2. Write a C# program to check whether a number is even or odd.
+
+3. Write a C# program to check whether a person is eligible to vote or not (age 18 or above).
+
+4. Write a C# program to check whether a number is zero or non-zero.
+
+5. Write a C# program to find the greatest between two numbers.
+
+6. Write a C# program to find the smallest between two numbers.
+
+7. Write a C# program to check whether a number is divisible by 5 or not.
+
+8. Write a C# program to check whether a number is divisible by 3 and 7.
+
+9. Write a C# program to check whether a person is eligible for a driving licence or not.
+
+10. Write a C# program to check whether a student has passed or failed (passing marks 33).
+
+Level 2: If-Else and Else-If Programs
+
+
+
+11. Write a C# program to find the greatest among three numbers.
+
+12. Write a C# program to find the smallest among three numbers.
+
+13. Write a C# program to check whether a year is a leap year or not OR 
+14. Write a C# program to check whether a character is a vowel or consonant.
+
+15. Write a C# program to check whether a character is uppercase or lowercase.
+
+16. Write a C# program to check whether a character is an alphabet, digit or special character.
+
+17. Write a C# program to calculate the grade of a student according to marks.
+
+18. Write a C# program to calculate electricity bills according to unit consumption.
+
+19. Write a C# program to calculate an employee's bonus according to salary and experience.
+
+20. Write a C# program to check whether a triangle is valid or not using three angles.
+
+
+
+Level 3: Logical Conditional Programs
+
+21. Write a C# program to check whether a number is divisible by both 5 and 11.
+
+22. Write a C# program to check whether a number is a two-digit, three-digit or four-digit number.
+
+23. Write a C# program to check whether a triangle is equilateral, isosceles or scalene.
+
+24. Write a C# program to calculate profit or loss using cost price and selling price.
+
+25. Write a C# program to calculate discount according to the purchase amount.
+
+26. Write a C# program to check whether a person is eligible for a bank loan according to age and salary.
+
+27. Write a C# program to check whether a number is divisible by 2, 3 or both.
+
+28. Write a C# program to calculate income tax according to annual income using given tax slabs.
+
+29. Write a C# program to check whether a person is child, teenager, adult or senior citizen according to age.
+
+30. Write a C# program to check whether three numbers are equal or different.
+
+Level 4: Switch Statement Programs
+
+
+31. Write a C# program to create a simple calculator using switch (+, -, *, /).
+
+32. Write a C# program to print the day name according to the day number (1–7).
+
+33. Write a C# program to print the month name according to the month number (1–12).
+
+34. Write a C# program to check whether a given month has 30 days, 31 days or 28/29 days.
+
+35. Write a C# program to create a menu-driven area calculator (Circle, Rectangle, Square, Triangle).
+
+36. Write a C# program to convert temperature from Celsius to Fahrenheit and Fahrenheit to Celsius using switch.
+
+37. Write a C# program to create a simple ATM menu (Check Balance, Deposit, Withdraw).
+
+38. Write a C# program to print a subject name according to the subject code using switch.
+
+39. Write a C# program to create a menu-driven arithmetic operation using switch.
+
+40. Write a C# program to create a traffic light system (Red, Yellow, Green) using switch.

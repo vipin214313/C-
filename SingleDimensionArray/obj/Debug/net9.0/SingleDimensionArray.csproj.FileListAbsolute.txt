@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\SingleDimensionArray\bin\Debug\net9.0\SingleDimensionArray.exe
+D:\workspace\vs-code-workspace\c#\SingleDimensionArray\bin\Debug\net9.0\SingleDimensionArray.deps.json
+D:\workspace\vs-code-workspace\c#\SingleDimensionArray\bin\Debug\net9.0\SingleDimensionArray.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\SingleDimensionArray\bin\Debug\net9.0\SingleDimensionArray.dll
+D:\workspace\vs-code-workspace\c#\SingleDimensionArray\bin\Debug\net9.0\SingleDimensionArray.pdb
+D:\workspace\vs-code-workspace\c#\SingleDimensionArray\obj\Debug\net9.0\SingleDimensionArray.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\SingleDimensionArray\obj\Debug\net9.0\SingleDimensionArray.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\SingleDimensionArray\obj\Debug\net9.0\SingleDimensionArray.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\SingleDimensionArray\obj\Debug\net9.0\SingleDimensionArray.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\SingleDimensionArray\obj\Debug\net9.0\SingleDimensionArray.dll
+D:\workspace\vs-code-workspace\c#\SingleDimensionArray\obj\Debug\net9.0\refint\SingleDimensionArray.dll
+D:\workspace\vs-code-workspace\c#\SingleDimensionArray\obj\Debug\net9.0\SingleDimensionArray.pdb
+D:\workspace\vs-code-workspace\c#\SingleDimensionArray\obj\Debug\net9.0\SingleDimensionArray.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\SingleDimensionArray\obj\Debug\net9.0\ref\SingleDimensionArray.dll

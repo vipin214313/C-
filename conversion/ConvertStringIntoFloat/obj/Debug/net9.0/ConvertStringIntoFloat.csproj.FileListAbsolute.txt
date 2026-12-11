@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoFloat\bin\Debug\net9.0\ConvertStringIntoFloat.exe
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoFloat\bin\Debug\net9.0\ConvertStringIntoFloat.deps.json
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoFloat\bin\Debug\net9.0\ConvertStringIntoFloat.runtimeconfig.json
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoFloat\bin\Debug\net9.0\ConvertStringIntoFloat.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoFloat\bin\Debug\net9.0\ConvertStringIntoFloat.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoFloat\obj\Debug\net9.0\ConvertStringIntoFloat.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoFloat\obj\Debug\net9.0\ConvertStringIntoFloat.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoFloat\obj\Debug\net9.0\ConvertStringIntoFloat.AssemblyInfo.cs
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoFloat\obj\Debug\net9.0\ConvertStringIntoFloat.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoFloat\obj\Debug\net9.0\ConvertStringIntoFloat.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoFloat\obj\Debug\net9.0\refint\ConvertStringIntoFloat.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoFloat\obj\Debug\net9.0\ConvertStringIntoFloat.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoFloat\obj\Debug\net9.0\ConvertStringIntoFloat.genruntimeconfig.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertStringIntoFloat\obj\Debug\net9.0\ref\ConvertStringIntoFloat.dll

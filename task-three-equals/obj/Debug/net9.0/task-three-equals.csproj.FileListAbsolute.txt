@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-three-equals\bin\Debug\net9.0\task-three-equals.exe
+D:\workspace\vs-code-workspace\c#\task-three-equals\bin\Debug\net9.0\task-three-equals.deps.json
+D:\workspace\vs-code-workspace\c#\task-three-equals\bin\Debug\net9.0\task-three-equals.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-three-equals\bin\Debug\net9.0\task-three-equals.dll
+D:\workspace\vs-code-workspace\c#\task-three-equals\bin\Debug\net9.0\task-three-equals.pdb
+D:\workspace\vs-code-workspace\c#\task-three-equals\obj\Debug\net9.0\task-three-equals.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-three-equals\obj\Debug\net9.0\task-three-equals.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-three-equals\obj\Debug\net9.0\task-three-equals.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-three-equals\obj\Debug\net9.0\task-three-equals.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-three-equals\obj\Debug\net9.0\task-three-equals.dll
+D:\workspace\vs-code-workspace\c#\task-three-equals\obj\Debug\net9.0\refint\task-three-equals.dll
+D:\workspace\vs-code-workspace\c#\task-three-equals\obj\Debug\net9.0\task-three-equals.pdb
+D:\workspace\vs-code-workspace\c#\task-three-equals\obj\Debug\net9.0\task-three-equals.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-three-equals\obj\Debug\net9.0\ref\task-three-equals.dll

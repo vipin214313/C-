@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-sellingand-cost-price\bin\Debug\net9.0\task-sellingand-cost-price.exe
+D:\workspace\vs-code-workspace\c#\task-sellingand-cost-price\bin\Debug\net9.0\task-sellingand-cost-price.deps.json
+D:\workspace\vs-code-workspace\c#\task-sellingand-cost-price\bin\Debug\net9.0\task-sellingand-cost-price.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-sellingand-cost-price\bin\Debug\net9.0\task-sellingand-cost-price.dll
+D:\workspace\vs-code-workspace\c#\task-sellingand-cost-price\bin\Debug\net9.0\task-sellingand-cost-price.pdb
+D:\workspace\vs-code-workspace\c#\task-sellingand-cost-price\obj\Debug\net9.0\task-sellingand-cost-price.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-sellingand-cost-price\obj\Debug\net9.0\task-sellingand-cost-price.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-sellingand-cost-price\obj\Debug\net9.0\task-sellingand-cost-price.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-sellingand-cost-price\obj\Debug\net9.0\task-sellingand-cost-price.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-sellingand-cost-price\obj\Debug\net9.0\task-sellingand-cost-price.dll
+D:\workspace\vs-code-workspace\c#\task-sellingand-cost-price\obj\Debug\net9.0\refint\task-sellingand-cost-price.dll
+D:\workspace\vs-code-workspace\c#\task-sellingand-cost-price\obj\Debug\net9.0\task-sellingand-cost-price.pdb
+D:\workspace\vs-code-workspace\c#\task-sellingand-cost-price\obj\Debug\net9.0\task-sellingand-cost-price.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-sellingand-cost-price\obj\Debug\net9.0\ref\task-sellingand-cost-price.dll

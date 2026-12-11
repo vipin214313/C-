@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\whileexamples\bin\Debug\net9.0\whileexamples.exe
+D:\workspace\vs-code-workspace\c#\whileexamples\bin\Debug\net9.0\whileexamples.deps.json
+D:\workspace\vs-code-workspace\c#\whileexamples\bin\Debug\net9.0\whileexamples.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\whileexamples\bin\Debug\net9.0\whileexamples.dll
+D:\workspace\vs-code-workspace\c#\whileexamples\bin\Debug\net9.0\whileexamples.pdb
+D:\workspace\vs-code-workspace\c#\whileexamples\obj\Debug\net9.0\whileexamples.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\whileexamples\obj\Debug\net9.0\whileexamples.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\whileexamples\obj\Debug\net9.0\whileexamples.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\whileexamples\obj\Debug\net9.0\whileexamples.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\whileexamples\obj\Debug\net9.0\whileexamples.dll
+D:\workspace\vs-code-workspace\c#\whileexamples\obj\Debug\net9.0\refint\whileexamples.dll
+D:\workspace\vs-code-workspace\c#\whileexamples\obj\Debug\net9.0\whileexamples.pdb
+D:\workspace\vs-code-workspace\c#\whileexamples\obj\Debug\net9.0\whileexamples.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\whileexamples\obj\Debug\net9.0\ref\whileexamples.dll

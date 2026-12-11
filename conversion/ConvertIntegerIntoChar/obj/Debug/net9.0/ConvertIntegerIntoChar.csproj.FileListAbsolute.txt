@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoChar\bin\Debug\net9.0\ConvertIntegerIntoChar.exe
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoChar\bin\Debug\net9.0\ConvertIntegerIntoChar.deps.json
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoChar\bin\Debug\net9.0\ConvertIntegerIntoChar.runtimeconfig.json
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoChar\bin\Debug\net9.0\ConvertIntegerIntoChar.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoChar\bin\Debug\net9.0\ConvertIntegerIntoChar.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoChar\obj\Debug\net9.0\ConvertIntegerIntoChar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoChar\obj\Debug\net9.0\ConvertIntegerIntoChar.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoChar\obj\Debug\net9.0\ConvertIntegerIntoChar.AssemblyInfo.cs
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoChar\obj\Debug\net9.0\ConvertIntegerIntoChar.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoChar\obj\Debug\net9.0\ConvertIntegerIntoChar.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoChar\obj\Debug\net9.0\refint\ConvertIntegerIntoChar.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoChar\obj\Debug\net9.0\ConvertIntegerIntoChar.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoChar\obj\Debug\net9.0\ConvertIntegerIntoChar.genruntimeconfig.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertIntegerIntoChar\obj\Debug\net9.0\ref\ConvertIntegerIntoChar.dll

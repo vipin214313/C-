@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-tex-slap\bin\Debug\net9.0\task-tex-slap.exe
+D:\workspace\vs-code-workspace\c#\task-tex-slap\bin\Debug\net9.0\task-tex-slap.deps.json
+D:\workspace\vs-code-workspace\c#\task-tex-slap\bin\Debug\net9.0\task-tex-slap.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-tex-slap\bin\Debug\net9.0\task-tex-slap.dll
+D:\workspace\vs-code-workspace\c#\task-tex-slap\bin\Debug\net9.0\task-tex-slap.pdb
+D:\workspace\vs-code-workspace\c#\task-tex-slap\obj\Debug\net9.0\task-tex-slap.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-tex-slap\obj\Debug\net9.0\task-tex-slap.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-tex-slap\obj\Debug\net9.0\task-tex-slap.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-tex-slap\obj\Debug\net9.0\task-tex-slap.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-tex-slap\obj\Debug\net9.0\task-tex-slap.dll
+D:\workspace\vs-code-workspace\c#\task-tex-slap\obj\Debug\net9.0\refint\task-tex-slap.dll
+D:\workspace\vs-code-workspace\c#\task-tex-slap\obj\Debug\net9.0\task-tex-slap.pdb
+D:\workspace\vs-code-workspace\c#\task-tex-slap\obj\Debug\net9.0\task-tex-slap.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-tex-slap\obj\Debug\net9.0\ref\task-tex-slap.dll

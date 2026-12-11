@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-gretestTwo\bin\Debug\net9.0\task-gretestTwo.exe
+D:\workspace\vs-code-workspace\c#\task-gretestTwo\bin\Debug\net9.0\task-gretestTwo.deps.json
+D:\workspace\vs-code-workspace\c#\task-gretestTwo\bin\Debug\net9.0\task-gretestTwo.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-gretestTwo\bin\Debug\net9.0\task-gretestTwo.dll
+D:\workspace\vs-code-workspace\c#\task-gretestTwo\bin\Debug\net9.0\task-gretestTwo.pdb
+D:\workspace\vs-code-workspace\c#\task-gretestTwo\obj\Debug\net9.0\task-gretestTwo.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-gretestTwo\obj\Debug\net9.0\task-gretestTwo.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-gretestTwo\obj\Debug\net9.0\task-gretestTwo.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-gretestTwo\obj\Debug\net9.0\task-gretestTwo.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-gretestTwo\obj\Debug\net9.0\task-gretestTwo.dll
+D:\workspace\vs-code-workspace\c#\task-gretestTwo\obj\Debug\net9.0\refint\task-gretestTwo.dll
+D:\workspace\vs-code-workspace\c#\task-gretestTwo\obj\Debug\net9.0\task-gretestTwo.pdb
+D:\workspace\vs-code-workspace\c#\task-gretestTwo\obj\Debug\net9.0\task-gretestTwo.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-gretestTwo\obj\Debug\net9.0\ref\task-gretestTwo.dll

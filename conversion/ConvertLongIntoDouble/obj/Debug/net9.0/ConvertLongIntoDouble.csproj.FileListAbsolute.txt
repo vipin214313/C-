@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\UI technolog\ConvertLongIntoDouble\bin\Debug\net9.0\ConvertLongIntoDouble.exe
+C:\Users\DELL\Desktop\UI technolog\ConvertLongIntoDouble\bin\Debug\net9.0\ConvertLongIntoDouble.deps.json
+C:\Users\DELL\Desktop\UI technolog\ConvertLongIntoDouble\bin\Debug\net9.0\ConvertLongIntoDouble.runtimeconfig.json
+C:\Users\DELL\Desktop\UI technolog\ConvertLongIntoDouble\bin\Debug\net9.0\ConvertLongIntoDouble.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertLongIntoDouble\bin\Debug\net9.0\ConvertLongIntoDouble.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertLongIntoDouble\obj\Debug\net9.0\ConvertLongIntoDouble.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\UI technolog\ConvertLongIntoDouble\obj\Debug\net9.0\ConvertLongIntoDouble.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertLongIntoDouble\obj\Debug\net9.0\ConvertLongIntoDouble.AssemblyInfo.cs
+C:\Users\DELL\Desktop\UI technolog\ConvertLongIntoDouble\obj\Debug\net9.0\ConvertLongIntoDouble.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertLongIntoDouble\obj\Debug\net9.0\ConvertLongIntoDouble.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertLongIntoDouble\obj\Debug\net9.0\refint\ConvertLongIntoDouble.dll
+C:\Users\DELL\Desktop\UI technolog\ConvertLongIntoDouble\obj\Debug\net9.0\ConvertLongIntoDouble.pdb
+C:\Users\DELL\Desktop\UI technolog\ConvertLongIntoDouble\obj\Debug\net9.0\ConvertLongIntoDouble.genruntimeconfig.cache
+C:\Users\DELL\Desktop\UI technolog\ConvertLongIntoDouble\obj\Debug\net9.0\ref\ConvertLongIntoDouble.dll

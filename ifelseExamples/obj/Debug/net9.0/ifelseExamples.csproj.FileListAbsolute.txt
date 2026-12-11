@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\ifelseExamples\bin\Debug\net9.0\ifelseExamples.exe
+D:\workspace\vs-code-workspace\c#\ifelseExamples\bin\Debug\net9.0\ifelseExamples.deps.json
+D:\workspace\vs-code-workspace\c#\ifelseExamples\bin\Debug\net9.0\ifelseExamples.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\ifelseExamples\bin\Debug\net9.0\ifelseExamples.dll
+D:\workspace\vs-code-workspace\c#\ifelseExamples\bin\Debug\net9.0\ifelseExamples.pdb
+D:\workspace\vs-code-workspace\c#\ifelseExamples\obj\Debug\net9.0\ifelseExamples.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\ifelseExamples\obj\Debug\net9.0\ifelseExamples.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\ifelseExamples\obj\Debug\net9.0\ifelseExamples.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\ifelseExamples\obj\Debug\net9.0\ifelseExamples.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\ifelseExamples\obj\Debug\net9.0\ifelseExamples.dll
+D:\workspace\vs-code-workspace\c#\ifelseExamples\obj\Debug\net9.0\refint\ifelseExamples.dll
+D:\workspace\vs-code-workspace\c#\ifelseExamples\obj\Debug\net9.0\ifelseExamples.pdb
+D:\workspace\vs-code-workspace\c#\ifelseExamples\obj\Debug\net9.0\ifelseExamples.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\ifelseExamples\obj\Debug\net9.0\ref\ifelseExamples.dll

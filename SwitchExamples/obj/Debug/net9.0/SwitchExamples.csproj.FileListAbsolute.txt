@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\SwitchExamples\bin\Debug\net9.0\SwitchExamples.exe
+D:\workspace\vs-code-workspace\c#\SwitchExamples\bin\Debug\net9.0\SwitchExamples.deps.json
+D:\workspace\vs-code-workspace\c#\SwitchExamples\bin\Debug\net9.0\SwitchExamples.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\SwitchExamples\bin\Debug\net9.0\SwitchExamples.dll
+D:\workspace\vs-code-workspace\c#\SwitchExamples\bin\Debug\net9.0\SwitchExamples.pdb
+D:\workspace\vs-code-workspace\c#\SwitchExamples\obj\Debug\net9.0\SwitchExamples.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\SwitchExamples\obj\Debug\net9.0\SwitchExamples.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\SwitchExamples\obj\Debug\net9.0\SwitchExamples.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\SwitchExamples\obj\Debug\net9.0\SwitchExamples.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\SwitchExamples\obj\Debug\net9.0\SwitchExamples.dll
+D:\workspace\vs-code-workspace\c#\SwitchExamples\obj\Debug\net9.0\refint\SwitchExamples.dll
+D:\workspace\vs-code-workspace\c#\SwitchExamples\obj\Debug\net9.0\SwitchExamples.pdb
+D:\workspace\vs-code-workspace\c#\SwitchExamples\obj\Debug\net9.0\SwitchExamples.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\SwitchExamples\obj\Debug\net9.0\ref\SwitchExamples.dll

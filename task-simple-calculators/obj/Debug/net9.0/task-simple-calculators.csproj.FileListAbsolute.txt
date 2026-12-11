@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-simple-calculators\bin\Debug\net9.0\task-simple-calculators.exe
+D:\workspace\vs-code-workspace\c#\task-simple-calculators\bin\Debug\net9.0\task-simple-calculators.deps.json
+D:\workspace\vs-code-workspace\c#\task-simple-calculators\bin\Debug\net9.0\task-simple-calculators.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-simple-calculators\bin\Debug\net9.0\task-simple-calculators.dll
+D:\workspace\vs-code-workspace\c#\task-simple-calculators\bin\Debug\net9.0\task-simple-calculators.pdb
+D:\workspace\vs-code-workspace\c#\task-simple-calculators\obj\Debug\net9.0\task-simple-calculators.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-simple-calculators\obj\Debug\net9.0\task-simple-calculators.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-simple-calculators\obj\Debug\net9.0\task-simple-calculators.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-simple-calculators\obj\Debug\net9.0\task-simple-calculators.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-simple-calculators\obj\Debug\net9.0\task-simple-calculators.dll
+D:\workspace\vs-code-workspace\c#\task-simple-calculators\obj\Debug\net9.0\refint\task-simple-calculators.dll
+D:\workspace\vs-code-workspace\c#\task-simple-calculators\obj\Debug\net9.0\task-simple-calculators.pdb
+D:\workspace\vs-code-workspace\c#\task-simple-calculators\obj\Debug\net9.0\task-simple-calculators.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-simple-calculators\obj\Debug\net9.0\ref\task-simple-calculators.dll

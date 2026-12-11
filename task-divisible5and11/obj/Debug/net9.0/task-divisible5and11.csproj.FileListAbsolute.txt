@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-divisible5and11\bin\Debug\net9.0\task-divisible5and11.exe
+D:\workspace\vs-code-workspace\c#\task-divisible5and11\bin\Debug\net9.0\task-divisible5and11.deps.json
+D:\workspace\vs-code-workspace\c#\task-divisible5and11\bin\Debug\net9.0\task-divisible5and11.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-divisible5and11\bin\Debug\net9.0\task-divisible5and11.dll
+D:\workspace\vs-code-workspace\c#\task-divisible5and11\bin\Debug\net9.0\task-divisible5and11.pdb
+D:\workspace\vs-code-workspace\c#\task-divisible5and11\obj\Debug\net9.0\task-divisible5and11.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-divisible5and11\obj\Debug\net9.0\task-divisible5and11.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-divisible5and11\obj\Debug\net9.0\task-divisible5and11.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-divisible5and11\obj\Debug\net9.0\task-divisible5and11.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-divisible5and11\obj\Debug\net9.0\task-divisible5and11.dll
+D:\workspace\vs-code-workspace\c#\task-divisible5and11\obj\Debug\net9.0\refint\task-divisible5and11.dll
+D:\workspace\vs-code-workspace\c#\task-divisible5and11\obj\Debug\net9.0\task-divisible5and11.pdb
+D:\workspace\vs-code-workspace\c#\task-divisible5and11\obj\Debug\net9.0\task-divisible5and11.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-divisible5and11\obj\Debug\net9.0\ref\task-divisible5and11.dll

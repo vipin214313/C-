@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\DemoProj1\bin\Debug\net9.0\DemoProj1.exe
+D:\workspace\vs-code-workspace\c#\DemoProj1\bin\Debug\net9.0\DemoProj1.deps.json
+D:\workspace\vs-code-workspace\c#\DemoProj1\bin\Debug\net9.0\DemoProj1.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\DemoProj1\bin\Debug\net9.0\DemoProj1.dll
+D:\workspace\vs-code-workspace\c#\DemoProj1\bin\Debug\net9.0\DemoProj1.pdb
+D:\workspace\vs-code-workspace\c#\DemoProj1\obj\Debug\net9.0\DemoProj1.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\DemoProj1\obj\Debug\net9.0\DemoProj1.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\DemoProj1\obj\Debug\net9.0\DemoProj1.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\DemoProj1\obj\Debug\net9.0\DemoProj1.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\DemoProj1\obj\Debug\net9.0\DemoProj1.dll
+D:\workspace\vs-code-workspace\c#\DemoProj1\obj\Debug\net9.0\refint\DemoProj1.dll
+D:\workspace\vs-code-workspace\c#\DemoProj1\obj\Debug\net9.0\DemoProj1.pdb
+D:\workspace\vs-code-workspace\c#\DemoProj1\obj\Debug\net9.0\DemoProj1.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\DemoProj1\obj\Debug\net9.0\ref\DemoProj1.dll

@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-threeNumbers\bin\Debug\net9.0\task-threeNumbers.exe
+D:\workspace\vs-code-workspace\c#\task-threeNumbers\bin\Debug\net9.0\task-threeNumbers.deps.json
+D:\workspace\vs-code-workspace\c#\task-threeNumbers\bin\Debug\net9.0\task-threeNumbers.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-threeNumbers\bin\Debug\net9.0\task-threeNumbers.dll
+D:\workspace\vs-code-workspace\c#\task-threeNumbers\bin\Debug\net9.0\task-threeNumbers.pdb
+D:\workspace\vs-code-workspace\c#\task-threeNumbers\obj\Debug\net9.0\task-threeNumbers.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-threeNumbers\obj\Debug\net9.0\task-threeNumbers.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-threeNumbers\obj\Debug\net9.0\task-threeNumbers.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-threeNumbers\obj\Debug\net9.0\task-threeNumbers.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-threeNumbers\obj\Debug\net9.0\task-threeNumbers.dll
+D:\workspace\vs-code-workspace\c#\task-threeNumbers\obj\Debug\net9.0\refint\task-threeNumbers.dll
+D:\workspace\vs-code-workspace\c#\task-threeNumbers\obj\Debug\net9.0\task-threeNumbers.pdb
+D:\workspace\vs-code-workspace\c#\task-threeNumbers\obj\Debug\net9.0\task-threeNumbers.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-threeNumbers\obj\Debug\net9.0\ref\task-threeNumbers.dll

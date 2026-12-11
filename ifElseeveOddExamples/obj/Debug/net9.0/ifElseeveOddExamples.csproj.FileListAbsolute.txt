@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\ifElseeveOddExamples\bin\Debug\net9.0\ifElseeveOddExamples.exe
+D:\workspace\vs-code-workspace\c#\ifElseeveOddExamples\bin\Debug\net9.0\ifElseeveOddExamples.deps.json
+D:\workspace\vs-code-workspace\c#\ifElseeveOddExamples\bin\Debug\net9.0\ifElseeveOddExamples.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\ifElseeveOddExamples\bin\Debug\net9.0\ifElseeveOddExamples.dll
+D:\workspace\vs-code-workspace\c#\ifElseeveOddExamples\bin\Debug\net9.0\ifElseeveOddExamples.pdb
+D:\workspace\vs-code-workspace\c#\ifElseeveOddExamples\obj\Debug\net9.0\ifElseeveOddExamples.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\ifElseeveOddExamples\obj\Debug\net9.0\ifElseeveOddExamples.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\ifElseeveOddExamples\obj\Debug\net9.0\ifElseeveOddExamples.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\ifElseeveOddExamples\obj\Debug\net9.0\ifElseeveOddExamples.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\ifElseeveOddExamples\obj\Debug\net9.0\ifElseeveOddExamples.dll
+D:\workspace\vs-code-workspace\c#\ifElseeveOddExamples\obj\Debug\net9.0\refint\ifElseeveOddExamples.dll
+D:\workspace\vs-code-workspace\c#\ifElseeveOddExamples\obj\Debug\net9.0\ifElseeveOddExamples.pdb
+D:\workspace\vs-code-workspace\c#\ifElseeveOddExamples\obj\Debug\net9.0\ifElseeveOddExamples.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\ifElseeveOddExamples\obj\Debug\net9.0\ref\ifElseeveOddExamples.dll

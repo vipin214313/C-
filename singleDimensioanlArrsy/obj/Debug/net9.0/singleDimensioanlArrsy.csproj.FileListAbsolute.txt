@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\singleDimensioanlArrsy\bin\Debug\net9.0\singleDimensioanlArrsy.exe
+D:\workspace\vs-code-workspace\c#\singleDimensioanlArrsy\bin\Debug\net9.0\singleDimensioanlArrsy.deps.json
+D:\workspace\vs-code-workspace\c#\singleDimensioanlArrsy\bin\Debug\net9.0\singleDimensioanlArrsy.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\singleDimensioanlArrsy\bin\Debug\net9.0\singleDimensioanlArrsy.dll
+D:\workspace\vs-code-workspace\c#\singleDimensioanlArrsy\bin\Debug\net9.0\singleDimensioanlArrsy.pdb
+D:\workspace\vs-code-workspace\c#\singleDimensioanlArrsy\obj\Debug\net9.0\singleDimensioanlArrsy.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\singleDimensioanlArrsy\obj\Debug\net9.0\singleDimensioanlArrsy.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\singleDimensioanlArrsy\obj\Debug\net9.0\singleDimensioanlArrsy.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\singleDimensioanlArrsy\obj\Debug\net9.0\singleDimensioanlArrsy.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\singleDimensioanlArrsy\obj\Debug\net9.0\singleDimensioanlArrsy.dll
+D:\workspace\vs-code-workspace\c#\singleDimensioanlArrsy\obj\Debug\net9.0\refint\singleDimensioanlArrsy.dll
+D:\workspace\vs-code-workspace\c#\singleDimensioanlArrsy\obj\Debug\net9.0\singleDimensioanlArrsy.pdb
+D:\workspace\vs-code-workspace\c#\singleDimensioanlArrsy\obj\Debug\net9.0\singleDimensioanlArrsy.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\singleDimensioanlArrsy\obj\Debug\net9.0\ref\singleDimensioanlArrsy.dll

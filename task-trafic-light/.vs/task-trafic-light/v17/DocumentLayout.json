@@ -1,0 +1,40 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\workspace\\vs-code-workspace\\c#\\task-trafic-light\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{97CE3BA6-5A33-4DCB-9718-763C7E87FC2A}|task-trafic-light.csproj|d:\\workspace\\vs-code-workspace\\c#\\task-trafic-light\\task-trafic-light.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{97CE3BA6-5A33-4DCB-9718-763C7E87FC2A}|task-trafic-light.csproj|solutionrelative:task-trafic-light.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "task-trafic-light",
+              "DocumentMoniker": "D:\\workspace\\vs-code-workspace\\c#\\task-trafic-light\\task-trafic-light.csproj",
+              "RelativeDocumentMoniker": "task-trafic-light.csproj",
+              "ToolTip": "D:\\workspace\\vs-code-workspace\\c#\\task-trafic-light\\task-trafic-light.csproj",
+              "RelativeToolTip": "task-trafic-light.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-09T10:16:57.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

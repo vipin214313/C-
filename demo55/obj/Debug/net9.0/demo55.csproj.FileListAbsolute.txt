@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\demo55\bin\Debug\net9.0\demo55.exe
+D:\workspace\vs-code-workspace\c#\demo55\bin\Debug\net9.0\demo55.deps.json
+D:\workspace\vs-code-workspace\c#\demo55\bin\Debug\net9.0\demo55.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\demo55\bin\Debug\net9.0\demo55.dll
+D:\workspace\vs-code-workspace\c#\demo55\bin\Debug\net9.0\demo55.pdb
+D:\workspace\vs-code-workspace\c#\demo55\obj\Debug\net9.0\demo55.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\demo55\obj\Debug\net9.0\demo55.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\demo55\obj\Debug\net9.0\demo55.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\demo55\obj\Debug\net9.0\demo55.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\demo55\obj\Debug\net9.0\demo55.dll
+D:\workspace\vs-code-workspace\c#\demo55\obj\Debug\net9.0\refint\demo55.dll
+D:\workspace\vs-code-workspace\c#\demo55\obj\Debug\net9.0\demo55.pdb
+D:\workspace\vs-code-workspace\c#\demo55\obj\Debug\net9.0\demo55.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\demo55\obj\Debug\net9.0\ref\demo55.dll

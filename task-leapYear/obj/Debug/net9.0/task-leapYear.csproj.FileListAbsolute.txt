@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\task-leapYear\obj\Debug\net9.0\task-leapYear.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\task-leapYear\obj\Debug\net9.0\task-leapYear.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\task-leapYear\obj\Debug\net9.0\task-leapYear.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\task-leapYear\obj\Debug\net9.0\task-leapYear.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\task-leapYear\bin\Debug\net9.0\task-leapYear.exe
+D:\workspace\vs-code-workspace\c#\task-leapYear\bin\Debug\net9.0\task-leapYear.deps.json
+D:\workspace\vs-code-workspace\c#\task-leapYear\bin\Debug\net9.0\task-leapYear.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\task-leapYear\bin\Debug\net9.0\task-leapYear.dll
+D:\workspace\vs-code-workspace\c#\task-leapYear\bin\Debug\net9.0\task-leapYear.pdb
+D:\workspace\vs-code-workspace\c#\task-leapYear\obj\Debug\net9.0\task-leapYear.dll
+D:\workspace\vs-code-workspace\c#\task-leapYear\obj\Debug\net9.0\refint\task-leapYear.dll
+D:\workspace\vs-code-workspace\c#\task-leapYear\obj\Debug\net9.0\task-leapYear.pdb
+D:\workspace\vs-code-workspace\c#\task-leapYear\obj\Debug\net9.0\task-leapYear.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\task-leapYear\obj\Debug\net9.0\ref\task-leapYear.dll

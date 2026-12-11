@@ -1,0 +1,80 @@
+Today task in c# using input method and type casting 
+
+==================
+Write a C# program to convert String into Integer using user input.
+
+
+
+Write a C# program to convert String into Double.
+
+
+
+Write a C# program to convert String into Float.
+
+
+
+Write a C# program to convert Integer into Double.
+
+
+
+Write a C# program to convert Double into Integer.
+
+
+
+Write a C# program to convert Integer into Float.
+
+
+
+Write a C# program to convert Float into Integer.
+
+
+
+Write a C# program to convert Integer into String.
+
+
+
+Write a C# program to convert Double into String.
+
+
+
+Write a C# program to convert String into Boolean.
+
+
+
+Write a C# program to convert Character into Integer.
+
+
+
+Write a C# program to convert Integer into Character.
+
+
+
+Write a C# program to convert String into Long.
+
+
+
+Write a C# program to convert Long into Double.
+
+
+
+Write a C# program to convert String into Decimal.
+
+
+
+Write a C# program to convert Decimal into Integer.
+
+
+
+Write a C# program to convert Integer into Byte.
+
+
+
+Write a C# program to convert String into Short.
+
+
+
+Write a C# program to convert String into Integer using Parse().
+
+
+
+Write a C# program to convert String into Integer using TryParse()

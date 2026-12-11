@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\looopJumpExamples\bin\Debug\net9.0\looopJumpExamples.exe
+D:\workspace\vs-code-workspace\c#\looopJumpExamples\bin\Debug\net9.0\looopJumpExamples.deps.json
+D:\workspace\vs-code-workspace\c#\looopJumpExamples\bin\Debug\net9.0\looopJumpExamples.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\looopJumpExamples\bin\Debug\net9.0\looopJumpExamples.dll
+D:\workspace\vs-code-workspace\c#\looopJumpExamples\bin\Debug\net9.0\looopJumpExamples.pdb
+D:\workspace\vs-code-workspace\c#\looopJumpExamples\obj\Debug\net9.0\looopJumpExamples.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\looopJumpExamples\obj\Debug\net9.0\looopJumpExamples.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\looopJumpExamples\obj\Debug\net9.0\looopJumpExamples.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\looopJumpExamples\obj\Debug\net9.0\looopJumpExamples.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\looopJumpExamples\obj\Debug\net9.0\looopJumpExamples.dll
+D:\workspace\vs-code-workspace\c#\looopJumpExamples\obj\Debug\net9.0\refint\looopJumpExamples.dll
+D:\workspace\vs-code-workspace\c#\looopJumpExamples\obj\Debug\net9.0\looopJumpExamples.pdb
+D:\workspace\vs-code-workspace\c#\looopJumpExamples\obj\Debug\net9.0\looopJumpExamples.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\looopJumpExamples\obj\Debug\net9.0\ref\looopJumpExamples.dll

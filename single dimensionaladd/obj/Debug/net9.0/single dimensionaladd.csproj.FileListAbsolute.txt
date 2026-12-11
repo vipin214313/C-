@@ -1,0 +1,14 @@
+D:\workspace\vs-code-workspace\c#\single dimensionaladd\bin\Debug\net9.0\single dimensionaladd.exe
+D:\workspace\vs-code-workspace\c#\single dimensionaladd\bin\Debug\net9.0\single dimensionaladd.deps.json
+D:\workspace\vs-code-workspace\c#\single dimensionaladd\bin\Debug\net9.0\single dimensionaladd.runtimeconfig.json
+D:\workspace\vs-code-workspace\c#\single dimensionaladd\bin\Debug\net9.0\single dimensionaladd.dll
+D:\workspace\vs-code-workspace\c#\single dimensionaladd\bin\Debug\net9.0\single dimensionaladd.pdb
+D:\workspace\vs-code-workspace\c#\single dimensionaladd\obj\Debug\net9.0\single dimensionaladd.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\vs-code-workspace\c#\single dimensionaladd\obj\Debug\net9.0\single dimensionaladd.AssemblyInfoInputs.cache
+D:\workspace\vs-code-workspace\c#\single dimensionaladd\obj\Debug\net9.0\single dimensionaladd.AssemblyInfo.cs
+D:\workspace\vs-code-workspace\c#\single dimensionaladd\obj\Debug\net9.0\single dimensionaladd.csproj.CoreCompileInputs.cache
+D:\workspace\vs-code-workspace\c#\single dimensionaladd\obj\Debug\net9.0\single dimensionaladd.dll
+D:\workspace\vs-code-workspace\c#\single dimensionaladd\obj\Debug\net9.0\refint\single dimensionaladd.dll
+D:\workspace\vs-code-workspace\c#\single dimensionaladd\obj\Debug\net9.0\single dimensionaladd.pdb
+D:\workspace\vs-code-workspace\c#\single dimensionaladd\obj\Debug\net9.0\single dimensionaladd.genruntimeconfig.cache
+D:\workspace\vs-code-workspace\c#\single dimensionaladd\obj\Debug\net9.0\ref\single dimensionaladd.dll
